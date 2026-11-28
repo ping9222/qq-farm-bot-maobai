@@ -28,11 +28,8 @@
 - [本地开发](#本地开发)
 - [日志与统计](#日志与统计)
 - [备份与升级](#备份与升级)
-- [常见问题](#常见问题)
 - [项目结构与技术栈](#项目结构与技术栈)
-- [反馈与贡献](#反馈与贡献)
-- [致谢与使用说明](#致谢与使用说明)
-
+- [免责声明](#免责声明)
 ## 项目能做什么
 
 | 模块 | 主要能力 |
@@ -522,3 +519,37 @@ docker compose ps
 **不要在常规升级时执行 `docker compose down -v`。** 其中 `-v` 会删除 Compose 管理的数据卷。也不要随意修改卷名，导致新容器挂载到空卷而看起来像数据丢失。
 
 重启或升级会中断游戏连接；完成后检查账号状态，按需重新启动或扫码。
+
+## 项目结构与技术栈
+
+```text
+maobai-qq-farm/
+├── core/                         # 助手后端、账号 Worker、服务与协议
+│   ├── client.js                 # Core 启动入口
+│   ├── src/                      # 农场、牧场、活动及管理逻辑
+│   ├── test/                     # Core 测试
+│   └── Dockerfile                # 助手镜像构建
+├── web/                          # Vue 网页界面
+│   └── src/                      # 页面、组件、状态与路由
+├── yyb-go/                       # 微信取码服务
+├── scripts/                      # 开发、构建、配置校验与检查脚本
+├── docker-compose.yml            # 助手与 YYB Go 独立部署
+├── .env.example                  # Compose 配置示例
+├── assistant.runtime.env.example # 容器运行环境示例
+├── pnpm-workspace.yaml           # pnpm 工作区
+└── README.md
+```
+
+| 层次 | 技术 |
+| --- | --- |
+| 前端 | Vue 3、TypeScript、Vite、Pinia、Vue Router、UnoCSS |
+| 后端 | Node.js、Express、Socket.IO、账号 Worker、Protobuf |
+| 存储 | SQLite、JSON 与本地缓存 |
+| 微信取码 | Go、Gin、SQLite |
+| 部署 | Docker、Docker Compose |
+| QQ 取码 | 外部兼容网关，本仓库不包含 QQ 运行核心 |
+
+各游戏账号由独立的 Worker 处理，通过 Core 向网页提供状态与操作能力。页面实时更新通过 Socket.IO 等接口完成。
+
+## 免责声明
+本项目仅供学习与研究用途。使用本工具可能违反游戏服务条款，由此产生的一切后果由使用者自行承担。
