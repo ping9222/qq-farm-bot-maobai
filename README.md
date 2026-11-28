@@ -17,6 +17,7 @@
 
 ## 目录
 
+- [界面预览](#界面预览)
 - [项目能做什么](#项目能做什么)
 - [农场功能](#农场功能)
 - [牧场功能](#牧场功能)
@@ -30,6 +31,24 @@
 - [备份与升级](#备份与升级)
 - [项目结构与技术栈](#项目结构与技术栈)
 - [免责声明](#免责声明)
+
+
+## 界面预览
+
+点击图片可查看原图。截图展示拍摄时的界面，名称与版本号以当前程序为准。
+
+| 农场概览 | 我的农场 |
+| --- | --- |
+| [![农场概览：账号状态、运行日志与今日统计](assets/screenshots/farm-overview.jpg)](assets/screenshots/farm-overview.jpg) | [![我的农场：土地详情与作物状态](assets/screenshots/farm-personal.jpg)](assets/screenshots/farm-personal.jpg) |
+
+| 农场策略设置 | 农场自动控制 |
+| --- | --- |
+| [![农场策略：种植优先级、背包种子与巡查设置](assets/screenshots/farm-strategy.jpg)](assets/screenshots/farm-strategy.jpg) | [![农场自动控制：自动化开关、务农与施肥设置](assets/screenshots/farm-automation.jpg)](assets/screenshots/farm-automation.jpg) |
+
+| 牧场概览 | 牧场自动控制 |
+| --- | --- |
+| [![牧场概览：牧场状态、运行日志与今日统计](assets/screenshots/ranch-overview.jpg)](assets/screenshots/ranch-overview.jpg) | [![牧场自动控制：养殖优先级、背包幼崽与巡查间隔](assets/screenshots/ranch-automation.jpg)](assets/screenshots/ranch-automation.jpg) |
+
 ## 项目能做什么
 
 | 模块 | 主要能力 |
