@@ -1,0 +1,29 @@
+*.enc
+db-config.enc
+
+# 环境变量（包含本地路径、密钥等，不入版本）
+.env
+.env.*
+!.env.example
+*.runtime.env
+core/data/
+data/
+yyb-go/resource/db/
+yyb-go/resource/avatars/
+yyb-go/resource/qr/
+assets/QQ20261127-*.png
+
+# Python venv（yybym 同机部署时自动创建）
+yybym/venv/
+yybym/__pycache__/
+yybym/pure_wxcode/__pycache__/
+yybym/accounts/*.json
+yybym/accounts/.dead/
+yybym/credentials.json
+yybym/evidence/
+
+# Node
+node_modules/
+core/dist/
+web/dist/
+.napcat-config-demo-data/

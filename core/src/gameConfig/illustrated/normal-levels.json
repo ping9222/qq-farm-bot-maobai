@@ -1,0 +1,550 @@
+{
+  "category": 1,
+  "categoryName": "普通图鉴",
+  "requestBodyHex": "0801",
+  "currentLevel": 25,
+  "currentPoints": 4240,
+  "levels": [
+    {
+      "level": 1,
+      "requiredPoints": 150,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 2,
+      "requiredPoints": 180,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 3,
+      "requiredPoints": 210,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 4,
+      "requiredPoints": 250,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 5,
+      "requiredPoints": 300,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 6,
+      "requiredPoints": 360,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 7,
+      "requiredPoints": 430,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 8,
+      "requiredPoints": 510,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 9,
+      "requiredPoints": 600,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 10,
+      "requiredPoints": 700,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 11,
+      "requiredPoints": 810,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 12,
+      "requiredPoints": 940,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 13,
+      "requiredPoints": 1080,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 14,
+      "requiredPoints": 1240,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 15,
+      "requiredPoints": 1410,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 16,
+      "requiredPoints": 1600,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 17,
+      "requiredPoints": 1810,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 18,
+      "requiredPoints": 2040,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 19,
+      "requiredPoints": 2290,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 20,
+      "requiredPoints": 2560,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 21,
+      "requiredPoints": 2850,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 22,
+      "requiredPoints": 3160,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 23,
+      "requiredPoints": 3490,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 24,
+      "requiredPoints": 3850,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 25,
+      "requiredPoints": 4230,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": true,
+      "rawFieldPresence": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "level": 26,
+      "requiredPoints": 4640,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "level": 27,
+      "requiredPoints": 5070,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "level": 28,
+      "requiredPoints": 5530,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "level": 29,
+      "requiredPoints": 6010,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "level": 30,
+      "requiredPoints": 6520,
+      "rewards": [
+        {
+          "id": 1002,
+          "name": "点券",
+          "count": 200
+        }
+      ],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "responseMeta": {
+    "clientSeq": "44",
+    "responseTime": "2026-08-19T11:14:27.436Z",
+    "bodyLength": 505,
+    "errorCode": "0"
+  }
+}

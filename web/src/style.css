@@ -1,0 +1,1102 @@
+/* ============================================
+   全局样式
+   ============================================ */
+
+/* NProgress */
+#nprogress .bar {
+  background: var(--c-accent) !important;
+  height: 2px !important;
+}
+#nprogress .peg {
+  box-shadow: 0 0 8px var(--c-accent), 0 0 2px var(--c-accent) !important;
+}
+
+/* 自定义滚动条覆盖 */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--c-border);
+  border-radius: 2px;
+}
+
+/* 动画工具 */
+.animate-fade-up {
+  animation: fade-up 0.5s var(--ease) both;
+}
+.delay-1 { animation-delay: 0.08s; }
+.delay-2 { animation-delay: 0.16s; }
+.delay-3 { animation-delay: 0.24s; }
+.delay-4 { animation-delay: 0.32s; }
+
+/* ==========================================================
+   统一页面容器
+   参考卡片式后台布局：保留原有功能与字段，只统一层级、间距和
+   选中状态。所有主页面添加 ui-page 后自动沿用这套视觉规则。
+   ========================================================== */
+:root {
+  --ui-page-surface: var(--c-surface);
+  --ui-page-border: var(--c-border);
+  --ui-page-muted: color-mix(in srgb, var(--c-bg) 86%, var(--c-surface));
+  --ui-page-accent: #3b82f6;
+  --ui-page-accent-strong: #2563eb;
+  --ui-page-shadow: 0 1px 3px rgba(15, 23, 42, 0.10), 0 1px 2px -1px rgba(15, 23, 42, 0.10);
+}
+
+.ui-page {
+  width: 100%;
+  max-width: none;
+  min-height: 100%;
+  margin: 0;
+  color: var(--c-text);
+  font-size: 13px;
+  --panel-padding: 12px;
+  --section-gap: 12px;
+}
+
+.ui-page .card,
+.ui-page .dog-card,
+.ui-page .friend-card,
+.ui-page .ill-card,
+.ui-page .panel,
+.ui-page .activity-nav,
+.ui-page .activity-content,
+.ui-page .personal-nav,
+.ui-page .personal-content,
+.ui-page .rounded-lg.bg-white,
+.ui-page .rounded-xl.bg-white {
+  border-color: var(--ui-page-border);
+  background: var(--ui-page-surface);
+  box-shadow: var(--ui-page-shadow);
+}
+
+.ui-page .card,
+.ui-page .panel,
+.ui-page .dog-card,
+.ui-page .friend-card,
+.ui-page .ill-card,
+.ui-page .activity-content,
+.ui-page .personal-content {
+  background: color-mix(in srgb, var(--ui-page-surface) 94%, transparent);
+}
+
+.ui-page .f-tabs,
+.ui-page .shop-tabs,
+.ui-page .ill-toolbar,
+.ui-page .analytics-tabs {
+  padding: 6px;
+  border: 1px solid var(--ui-page-border);
+  border-radius: 8px;
+  background: var(--ui-page-surface);
+  box-shadow: var(--ui-page-shadow);
+}
+
+.ui-page .f-tab.sel,
+.ui-page .shop-tab.sel,
+.ui-page .ill-fbtn.sel,
+.ui-page .settings-tab.sel,
+.ui-page .btn-primary,
+.ui-page .btn-buy-sm,
+.ui-page .fbtn.primary {
+  border-color: var(--ui-page-accent) !important;
+  background: var(--ui-page-accent) !important;
+  color: #fff !important;
+}
+
+.ui-page .f-tab.sel:hover,
+.ui-page .shop-tab.sel:hover,
+.ui-page .ill-fbtn.sel:hover,
+.ui-page .settings-tab.sel:hover,
+.ui-page .btn-primary:hover,
+.ui-page .btn-buy-sm:hover,
+.ui-page .fbtn.primary:hover {
+  background: var(--ui-page-accent-strong) !important;
+}
+
+.ui-page .ill-card,
+.ui-page .friend-card,
+.ui-page .dog-card,
+.ui-page .card,
+.ui-page .panel {
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.ui-page .ill-card:hover,
+.ui-page .friend-card:hover,
+.ui-page .dog-card:hover {
+  border-color: #cbd9f0;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+/* Unified page rhythm: keep every top-level view on the same title baseline. */
+.main > .ui-page {
+  padding: 0 !important;
+}
+
+.main > .ui-page > .page-hero {
+  min-height: 36px;
+  margin: 0 0 4px !important;
+  padding-bottom: 6px;
+}
+
+.main > .ui-page > .ill-heading {
+  min-height: 36px;
+  margin: 0 0 4px;
+  align-items: flex-start;
+  padding-top: 2px;
+}
+
+.main > .ui-page > .shop-header {
+  min-height: 44px;
+  margin: 0 0 4px;
+  padding: 4px 8px;
+}
+.main > .ui-page > .shop-header > .shop-title {
+  align-self: flex-start;
+  margin-top: 2px;
+}
+
+.main > .ui-page .skins-page-head {
+  margin: 0 0 4px;
+  padding: 2px 0 4px;
+}
+
+/* Admin and agent panels use a legacy utility layout; give them the same title rhythm. */
+.main > .admin-panel {
+  padding: 0 !important;
+}
+
+.main > .admin-panel > h2 {
+  min-height: 40px;
+  margin: 0 0 6px !important;
+  padding-top: 2px;
+  box-sizing: border-box;
+  align-items: flex-start;
+  font-size: 21px !important;
+  line-height: 1.3;
+}
+
+.main > .admin-panel > h2 + .flex.flex-wrap {
+  margin-bottom: 8px !important;
+  gap: 6px !important;
+}
+
+.page-hero-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 3px 8px;
+  color: #2868d6;
+  border: 1px solid #c9daf8;
+  border-radius: 6px;
+  background: #f8fbff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+.page-hero-refresh:hover:not(:disabled) { color: #fff; border-color: var(--ui-page-accent); background: var(--ui-page-accent); }
+.page-hero-refresh:disabled { cursor: not-allowed; opacity: .55; }
+
+.ui-page button[class*="refresh"] {
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+}
+
+button[class*="refresh"],
+.page-hero-refresh,
+.ui-refresh-control {
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+}
+
+:is(.activity-refresh-button, .activity-header__refresh, .refresh-button, .pd-icon-button, .wx-refresh-modal-close) {
+  width: 28px !important;
+  min-width: 28px !important;
+  height: 28px !important;
+  min-height: 28px !important;
+  flex-basis: 28px !important;
+  padding: 0 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 720px) {
+  .ui-page .f-tabs,
+  .ui-page .shop-tabs,
+  .ui-page .ill-toolbar,
+  .ui-page .analytics-tabs {
+    border-radius: 11px;
+  }
+}
+
+/* Reference-site secondary navigation */
+.reference-split,
+.personal-shell,
+.activity-shell,
+.settings-shell,
+.friends-shell,
+.analytics-shell,
+.illustrated-shell {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 196px minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.reference-module-nav,
+.personal-nav,
+.activity-nav,
+.settings-nav,
+.friends-nav,
+.analytics-nav,
+.illustrated-nav {
+  display: grid;
+  align-content: start;
+  padding: 8px;
+  gap: 5px;
+  border: 1px solid var(--ui-page-border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ui-page-surface) 94%, transparent);
+  box-shadow: var(--ui-page-shadow);
+}
+
+.reference-module-tab,
+.personal-tab,
+.activity-nav button,
+.settings-tab,
+.friends-nav .f-tab,
+.analytics-nav button,
+.illustrated-nav button {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 50px;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  color: var(--c-text-dim);
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.reference-module-tab strong,
+.personal-tab strong,
+.activity-nav button strong,
+.settings-tab strong,
+.friends-nav .f-tab strong,
+.analytics-nav button strong,
+.illustrated-nav button strong {
+  font-weight: 600;
+}
+
+.reference-module-tab:hover,
+.personal-tab:hover,
+.activity-nav button:hover,
+.settings-tab:hover,
+.friends-nav .f-tab:hover,
+.analytics-nav button:hover,
+.illustrated-nav button:hover {
+  background: color-mix(in srgb, var(--c-border) 28%, transparent);
+}
+
+.reference-module-tab.sel,
+.personal-tab.sel,
+.activity-nav button.active,
+.settings-tab.sel,
+.friends-nav .f-tab.sel,
+.analytics-nav button.sel,
+.illustrated-nav button.sel {
+  color: #fff;
+  background: #3b82f6;
+  box-shadow: 0 6px 14px rgba(59, 130, 246, .24);
+}
+
+@media (max-width: 1023px) {
+  .reference-split,
+  .personal-shell,
+  .activity-shell,
+  .settings-shell,
+  .friends-shell,
+  .analytics-shell,
+  .illustrated-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reference-module-nav,
+  .personal-nav,
+  .activity-nav,
+  .settings-nav,
+  .friends-nav,
+  .analytics-nav,
+  .illustrated-nav {
+    display: flex;
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px;
+    gap: 6px;
+  }
+
+  .reference-module-tab,
+  .personal-tab,
+  .activity-nav button,
+  .settings-tab,
+  .friends-nav .f-tab,
+  .analytics-nav button,
+  .illustrated-nav button {
+    min-width: 92px;
+    min-height: 64px;
+    flex: 1 0 92px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px;
+    text-align: center;
+  }
+}
+
+/* ==========================================================
+   统一夜间模式
+   所有页面共享相同的表面、边框和三档文字对比度。业务状态色保留，
+   但不再允许浅色卡片或白色控件混入深色页面。
+   ========================================================== */
+.dark { color-scheme: dark; }
+
+.dark body,
+.dark #app,
+.dark .app-root {
+  background: var(--c-bg);
+  color: var(--c-text);
+}
+
+.dark .bg-white { background-color: var(--c-surface) !important; }
+.dark .bg-gray-50,
+.dark .bg-gray-100 { background-color: var(--c-surface-soft) !important; }
+.dark .text-gray-900,
+.dark .text-gray-800 { color: var(--c-text) !important; }
+.dark .text-gray-700,
+.dark .text-gray-600 { color: var(--c-text-soft) !important; }
+.dark .text-gray-500,
+.dark .text-gray-400 { color: var(--c-text-dim) !important; }
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-gray-600,
+.dark .border-gray-700 { border-color: var(--c-border) !important; }
+.dark .divide-gray-200 > :not([hidden]) ~ :not([hidden]),
+.dark .divide-gray-700 > :not([hidden]) ~ :not([hidden]) { border-color: var(--c-border) !important; }
+
+.dark input:not([type='checkbox']):not([type='radio']),
+.dark textarea,
+.dark select {
+  color: var(--c-text);
+  border-color: var(--c-border);
+  background: var(--c-surface-soft);
+}
+.dark input::placeholder,
+.dark textarea::placeholder { color: #7f8a9d; opacity: 1; }
+.dark input:disabled,
+.dark textarea:disabled,
+.dark select:disabled { color: #7f8a9d; background: #1a2230; }
+
+.dark .ui-page .card,
+.dark .ui-page .panel,
+.dark .ui-page .dog-card,
+.dark .ui-page .friend-card,
+.dark .ui-page .ill-card,
+.dark .ui-page .activity-nav,
+.dark .ui-page .activity-content,
+.dark .ui-page .personal-nav,
+.dark .ui-page .personal-content,
+.dark .ui-page .settings-nav,
+.dark .ui-page .friends-nav,
+.dark .ui-page .analytics-nav,
+.dark .ui-page .illustrated-nav {
+  color: var(--c-text);
+  border-color: var(--c-border);
+  background: var(--c-surface);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .16);
+}
+
+.dark .ui-page .f-tabs,
+.dark .ui-page .shop-tabs,
+.dark .ui-page .ill-toolbar,
+.dark .ui-page .analytics-tabs {
+  border-color: var(--c-border);
+  background: var(--c-surface);
+  box-shadow: none;
+}
+
+/* 活动 */
+.dark .activity-nav button:not(.active):hover,
+.dark .personal-tab:not(.sel):hover { color: var(--c-text); background: var(--c-surface-raised); }
+.dark .ui-page .settings-tab:not(.sel):hover {
+  color: var(--c-text);
+  background: var(--c-surface-raised) !important;
+}
+.dark .activity-nav button:not(.active) .nav-icon,
+.dark .personal-tab:not(.sel) .personal-tab-icon { color: var(--c-text-dim); background: var(--c-surface-soft); }
+.dark .activity-refresh-button,
+.dark .qingniang-panel .activity-refresh-button {
+  color: var(--c-text-soft) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface-raised) !important;
+}
+.dark .activity-refresh-button:hover:not(:disabled),
+.dark .qingniang-panel .activity-refresh-button:hover:not(:disabled) { color: #9ec2ff !important; border-color: #5874a0 !important; background: #273a56 !important; }
+.dark .stargazing-grid article,
+.dark .solar-grid article,
+.dark .goods-grid article { color: var(--c-text) !important; border-color: var(--c-border) !important; background: var(--c-surface-soft) !important; }
+.dark .stargazing-grid article.claimed,
+.dark .stargazing-grid article.available,
+.dark .solar-grid article.claimed { border-color: #4f6f9f !important; background: color-mix(in srgb, #3b82f6 10%, var(--c-surface)) !important; }
+.dark .solar-grid article.available { border-color: #3f8068 !important; background: color-mix(in srgb, #10b981 9%, var(--c-surface)) !important; }
+.dark .star-mark { color: var(--c-text-dim); background: var(--c-surface-raised); }
+.dark .claimed .star-mark,
+.dark .available .star-mark { color: #9ec2ff; background: rgba(59, 130, 246, .18); }
+.dark .star-copy h3,
+.dark .solar-grid h3,
+.dark .goods-grid h4 { color: var(--c-text); }
+.dark .star-copy p,
+.dark .star-copy small,
+.dark .solar-grid p,
+.dark .solar-grid article > div > span { color: var(--c-text-dim); }
+.dark .activity-status.active { color: #6ee7b7 !important; background: rgba(16, 185, 129, .16) !important; }
+.dark .activity-status.upcoming { color: #7dd3fc !important; background: rgba(14, 165, 233, .16) !important; }
+.dark .activity-status.permanent { color: #c4b5fd !important; background: rgba(139, 92, 246, .16) !important; }
+.dark .activity-status.ended { color: var(--c-text-dim) !important; background: var(--c-surface-raised) !important; }
+.dark .activity-inline-warning { color: #f7c66a; border-color: #6e5730; background: #2a261f; }
+.dark .progress-track { background: var(--c-surface-raised); }
+
+/* 好友、图鉴、个人和装扮 */
+.dark .f-title,
+.dark .friend-name { color: var(--c-text); }
+.dark .f-search,
+.dark .f-tab,
+.dark .friend-card,
+.dark .expanded-lands { color: var(--c-text-soft); border-color: var(--c-border); background: var(--c-surface); }
+.dark .f-tab:hover { background: var(--c-surface-raised); }
+.dark .friend-blocked-tag,
+.dark .friend-meta .tag { color: var(--c-text-dim); background: var(--c-surface-raised); }
+.dark .friend-meta .tag.gold { color: #f6c86d; background: rgba(245, 158, 11, .15); }
+.dark .friend-meta .tag.pending { color: #fdba74; background: rgba(249, 115, 22, .15); }
+.dark .ill-fbtn,
+.dark .btn-sm,
+.dark .ill-card { color: var(--c-text-soft); border-color: var(--c-border); background: var(--c-surface); }
+.dark .ill-fbtn:hover,
+.dark .btn-sm:hover { background: var(--c-surface-raised); }
+.dark .ill-card.locked { background: var(--c-surface-soft); }
+.dark .ill-badge,
+.dark .ill-img-fb { color: var(--c-text-dim); background: var(--c-surface-raised); }
+.dark .ill-name { color: var(--c-text); }
+.dark .appearance-stats,
+.dark .appearance-card-main,
+.dark .skin-equip-item { color: var(--c-text); border-color: var(--c-border); background: var(--c-surface-soft); }
+
+/* 狗狗、商城与统计 */
+.dark .dog-reward-status { border-color: rgba(251, 113, 133, .22); background: rgba(136, 19, 55, .18); }
+.dark .dog-reward-avatar { border-color: rgba(251, 113, 133, .22); background: var(--c-surface-raised); }
+.dark .shop-page .goods-card { border-color: #405a7d; background: color-mix(in srgb, #3b82f6 8%, var(--c-surface)); }
+.dark .shop-page .goods-card > button { color: #9ec2ff; background: rgba(59, 130, 246, .18); }
+.dark .summary-strip,
+.dark .ranking-panel { color: var(--c-text); border-color: var(--c-border); background: var(--c-surface); }
+.dark .summary-strip div + div,
+.dark .ranking-panel th,
+.dark .ranking-panel td { border-color: var(--c-border); }
+.dark .summary-strip strong { color: var(--c-text); }
+.dark .metric-tabs { border-color: var(--c-border); background: var(--c-surface-soft); }
+.dark .metric-tabs button { color: var(--c-text-dim); }
+.dark .metric-tabs button.active { color: #9ec2ff; background: var(--c-surface-raised); box-shadow: none; }
+.dark .ranking-panel th { color: var(--c-text-dim); background: var(--c-surface-soft); }
+.dark .rank,
+.dark .avatar.fallback,
+.dark .status { color: var(--c-text-dim); background: var(--c-surface-raised); }
+.dark .status.online { color: #6ee7b7; background: rgba(16, 185, 129, .16); }
+
+/* 登录页也遵循当前主题，不再保留突兀白色表单。 */
+.dark .login-page { background: var(--c-bg); }
+.dark .login-card,
+.dark .form-panel,
+.dark .login-modal { color: var(--c-text); background: var(--c-surface); }
+.dark .login-card { box-shadow: 0 24px 58px rgba(0, 0, 0, .34); }
+.dark .login-head h2,
+.dark .field-label,
+.dark .login-modal h2,
+.dark .login-modal label > span { color: var(--c-text); }
+.dark .login-head p,
+.dark .login-modal > p,
+.dark .password-strength small,
+.dark .login-footer span { color: var(--c-text-dim); }
+.dark .login-field > input,
+.dark .password-wrap,
+.dark .login-modal input { color: var(--c-text); border-color: var(--c-border); background: var(--c-surface-soft); }
+.dark .login-footer { border-color: var(--c-border); }
+.dark .login-nav i { background: var(--c-border); }
+.dark .login-alert.error { color: #fca5a5; background: rgba(239, 68, 68, .14); }
+.dark .login-alert.success { color: #86efac; background: rgba(34, 197, 94, .14); }
+.dark .modal-actions .outline,
+.dark .close-button.outline { color: #9ec2ff; border-color: var(--c-border); background: var(--c-surface-raised); }
+.dark .changelog-modal pre { color: var(--c-text-soft); background: var(--c-surface-soft); }
+
+/* 青酿与旧神秘商店页 */
+.dark .qingniang-summary article,
+.dark .qingniang-card,
+.dark .mystery-page .panel { color: var(--c-text); border-color: var(--c-border); background: var(--c-surface); }
+.dark .qingniang-card header > span,
+.dark .reward-icon { background: var(--c-surface-raised); }
+.dark .mystery-page .currency-option { color: var(--c-text-soft); border-color: var(--c-border); background: var(--c-surface-soft); }
+.dark .mystery-page .currency-option.selected { color: #f7c66a; border-color: #80672f; background: rgba(245, 158, 11, .12); }
+.dark .mystery-page .state-card strong { color: var(--c-text); }
+.dark .mystery-page .offer-image { background: var(--c-surface-raised); }
+
+/* Scoped component fallbacks: keep every neutral surface inside the dark palette. */
+.dark .brand-icon,
+.dark .token-icon,
+.dark .page-hero-eyebrow,
+.dark .month-card-badge,
+.dark .exp-bar,
+.dark .clear-btn,
+.dark .ill-fbtn,
+.dark .btn-sm,
+.dark .skin-cat {
+  color: var(--c-text-dim) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface-raised) !important;
+}
+
+.dark .page-hero-eyebrow,
+.dark .brand-icon,
+.dark .token-icon {
+  color: #9ec2ff !important;
+  background: rgba(59, 130, 246, .16) !important;
+}
+
+.dark .month-card-badge.active {
+  color: #f7c66a !important;
+  background: rgba(245, 158, 11, .15) !important;
+}
+
+.dark .dash .account-name,
+.dark .dash .log-title,
+.dark .dash .section-label {
+  color: #e2e8f0 !important;
+}
+
+.dark .dash .account-icon,
+.dark .dash .card-level {
+  color: #9ec2ff !important;
+  background: rgba(59, 130, 246, .18) !important;
+}
+.dark .dash .resource-heading-icon {
+  color: #6ee7b7 !important;
+  background: rgba(16, 185, 129, .16) !important;
+}
+.dark .dash .resource-heading { color: var(--c-text-soft) !important; }
+.dark .dash .resource-label { color: var(--c-text-dim) !important; }
+
+.dark .dash .resource-item strong,
+.dark .dash .timer-val,
+.dark .dash .op-val,
+.dark .dash .log-msg {
+  color: var(--c-text-soft) !important;
+}
+
+.dark .dash .log-tag.sys { color: #93c5fd !important; background: rgba(59, 130, 246, .18) !important; }
+.dark .dash .log-tag.ok { color: #86efac !important; background: rgba(34, 197, 94, .17) !important; }
+.dark .dash .log-tag.warn { color: #f7c66a !important; background: rgba(245, 158, 11, .17) !important; }
+.dark .dash .log-tag.err { color: #fca5a5 !important; background: rgba(239, 68, 68, .17) !important; }
+
+.dark .collection-section,
+.dark .resource-section,
+.dark .appearance-profile-avatar,
+.dark .skin-card,
+.dark .skin-equip-bar {
+  border-color: var(--c-border) !important;
+}
+
+.dark .ill-error {
+  color: #fca5a5 !important;
+  border: 1px solid rgba(239, 68, 68, .24);
+  background: rgba(127, 29, 29, .2) !important;
+}
+
+.dark .ill-badge,
+.dark .ill-img-fb {
+  color: var(--c-text-dim) !important;
+  background: var(--c-surface-raised) !important;
+}
+
+.dark .ill-fbtn:hover,
+.dark .btn-sm:hover,
+.dark .skin-cat:hover,
+.dark .clear-btn:hover {
+  color: var(--c-text-soft) !important;
+  background: color-mix(in srgb, var(--c-border) 52%, var(--c-surface)) !important;
+}
+
+.dark .ill-fbtn.sel,
+.dark .btn-sm.btn-primary,
+.dark .skin-cat.sel {
+  color: #fff !important;
+  border-color: #3b82f6 !important;
+  background: #3b82f6 !important;
+}
+
+.dark .summary-icon.seed,
+.dark .reward-icon { color: #6ee7b7 !important; background: rgba(16, 185, 129, .15) !important; }
+.dark .summary-icon.fruit { color: #fdba74 !important; background: rgba(249, 115, 22, .15) !important; }
+.dark .summary-icon.brew { color: #9ec2ff !important; background: rgba(59, 130, 246, .16) !important; }
+.dark .summary-icon.gold { color: #f7c66a !important; background: rgba(245, 158, 11, .15) !important; }
+
+.dark .agent-panel span[class*="bg-blue-100"] { color: #93c5fd !important; background: rgba(59, 130, 246, .16) !important; }
+.dark .agent-panel span[class*="bg-green-100"] { color: #86efac !important; background: rgba(34, 197, 94, .15) !important; }
+.dark .agent-panel span[class*="bg-gray-100"] { color: var(--c-text-soft) !important; background: var(--c-surface-raised) !important; }
+.dark .agent-panel span[class*="bg-purple-100"] { color: #c4b5fd !important; background: rgba(139, 92, 246, .16) !important; }
+.dark .agent-panel span[class*="bg-orange-100"] { color: #fdba74 !important; background: rgba(249, 115, 22, .15) !important; }
+.dark .agent-panel span[class*="bg-red-100"] { color: #fca5a5 !important; background: rgba(239, 68, 68, .15) !important; }
+
+/* Teleported mystery-shop dialog lives outside the scoped component root. */
+.dark .mystery-offer-modal {
+  color: var(--c-text) !important;
+  border-color: #40516b !important;
+  background: color-mix(in srgb, var(--c-surface) 92%, #1d4ed8 8%) !important;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, .42) !important;
+}
+.dark .mystery-offer-header strong,
+.dark .mystery-product-stage > strong,
+.dark .mystery-price-copy strong,
+.dark .mystery-offer-state strong { color: var(--c-text) !important; }
+.dark .mystery-offer-header small { color: #9ec2ff !important; }
+.dark .mystery-offer-shop-icon,
+.dark .mystery-product-image,
+.dark .mystery-price-icon { color: #9ec2ff !important; background: #26364d !important; }
+.dark .mystery-product-stage {
+  color: var(--c-text);
+  border-color: #40516b !important;
+  background: #1a2536 !important;
+}
+.dark .mystery-price-row { background: #1a2536 !important; }
+.dark .mystery-product-meta,
+.dark .mystery-price-copy small,
+.dark .mystery-countdown,
+.dark .mystery-offer-state { color: var(--c-text-dim) !important; }
+.dark .mystery-product-meta em,
+.dark .mystery-limit-pill { color: #9ec2ff !important; background: rgba(59, 130, 246, .18) !important; }
+.dark .mystery-close-button {
+  color: var(--c-text-soft) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface-raised) !important;
+}
+.dark .mystery-close-button:hover:not(:disabled) { background: #31415a !important; }
+.dark .mystery-notice {
+  color: #f7c66a !important;
+  border-color: #6e5730 !important;
+  background: #2a261f !important;
+}
+
+.dark .header-account-copy strong,
+.dark .sidebar-user-copy strong,
+.dark .acct-game-name {
+  color: #e2e8f0 !important;
+}
+.dark .dropdown-item.active .acct-game-name { color: #c7dcff !important; }
+.dark .dropdown-acct .acct-sub { color: #94a3b8 !important; }
+
+/* Personal subviews and task/bag panels. */
+.dark .task-panel-heading {
+  color: var(--c-text-soft) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface-soft) !important;
+}
+.dark .task-panel-heading h2,
+.dark .bag-panel-title h2 { color: #e2e8f0 !important; }
+.dark .task-panel-heading p,
+.dark .bag-panel-title > span { color: #8bb8ff !important; }
+.dark .task-panel-heading small { color: var(--c-text-dim) !important; }
+
+.dark .appearance-stats {
+  color: var(--c-text-soft) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface-soft) !important;
+}
+.dark .appearance-head { border-color: var(--c-border) !important; }
+.dark .appearance-stats > div { border-color: var(--c-border) !important; }
+.dark .appearance-stats strong { color: var(--c-text-soft) !important; }
+.dark .appearance-stats strong.owned-count { color: #6ee7b7 !important; }
+.dark .appearance-stats strong.locked-count,
+.dark .appearance-stats span { color: var(--c-text-dim) !important; }
+
+.dark .skin-equip-bar,
+.dark .skin-equip-item,
+.dark .skin-card,
+.dark .appearance-card {
+  color: var(--c-text-soft) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface) !important;
+}
+.dark .skin-equip-item { background: var(--c-surface-soft) !important; }
+.dark .skin-equip-item:hover { border-color: var(--c-border-strong) !important; background: var(--c-surface-raised) !important; }
+.dark .skin-equip-label,
+.dark .skin-name,
+.dark .appearance-card-copy strong { color: #e2e8f0 !important; }
+.dark .skin-equip-worn { color: #9ec2ff !important; }
+.dark .skin-desc,
+.dark .skin-equip-count { color: var(--c-text-dim) !important; }
+
+/* Friend list text and commands keep their meaning without light-mode pills. */
+.dark .friend-name { color: #e2e8f0 !important; }
+.dark .friend-gid { color: var(--c-text-dim) !important; }
+.dark .friend-meta .tag { color: var(--c-text-soft) !important; background: var(--c-surface-raised) !important; }
+.dark .friend-meta .tag.gold { color: #f7c66a !important; background: rgba(245, 158, 11, .15) !important; }
+.dark .friend-meta .tag.dog { color: #fca5a5 !important; background: rgba(239, 68, 68, .17) !important; }
+.dark .friend-meta .tag.pending { color: #fdba74 !important; background: rgba(249, 115, 22, .15) !important; }
+.dark .friend-actions .fbtn.steal { color: #93c5fd !important; background: rgba(59, 130, 246, .18) !important; }
+.dark .friend-actions .fbtn.farm,
+.dark .friend-actions .fbtn.weed { color: #86efac !important; background: rgba(34, 197, 94, .17) !important; }
+.dark .friend-actions .fbtn.water { color: #67e8f9 !important; background: rgba(6, 182, 212, .16) !important; }
+.dark .friend-actions .fbtn.bug { color: #fca5a5 !important; background: rgba(239, 68, 68, .17) !important; }
+.dark .friend-actions .fbtn.bad { color: #f7c66a !important; background: rgba(245, 158, 11, .17) !important; }
+.dark .friend-actions .fbtn.shield { color: #d8b4fe !important; background: rgba(168, 85, 247, .17) !important; }
+.dark .expanded-lands { color: var(--c-text-soft) !important; border-color: var(--c-border) !important; background: var(--c-surface-soft) !important; }
+
+.dark .settings-content .bg-amber-50 {
+  color: #f7c66a !important;
+  border-color: #6e5730 !important;
+  background: rgba(245, 158, 11, .13) !important;
+}
+
+/* ==========================================================
+   Final UI normalization
+   Keep every route's existing structure while sharing one visual rhythm.
+   ========================================================== */
+.reference-split,
+.personal-shell,
+.activity-shell,
+.settings-shell,
+.friends-shell,
+.analytics-shell,
+.illustrated-shell {
+  gap: var(--page-gap);
+}
+
+.ui-page .card,
+.ui-page .panel,
+.ui-page .dog-card,
+.ui-page .friend-card,
+.ui-page .ill-card,
+.ui-page .activity-nav,
+.ui-page .activity-content,
+.ui-page .personal-nav,
+.ui-page .personal-content,
+.ui-page .settings-nav,
+.ui-page .settings-content,
+.ui-page .friends-nav,
+.ui-page .friends-content,
+.ui-page .analytics-nav,
+.ui-page .analytics-content,
+.ui-page .illustrated-nav,
+.ui-page .illustrated-main,
+.ui-page .ranking-panel,
+.ui-page .summary-strip,
+.ui-page .metric-tabs {
+  border-radius: var(--card-radius) !important;
+}
+
+/* 参考站布局：侧边导航外框比主内容卡片更圆。 */
+.ui-page .reference-module-nav,
+.ui-page .personal-nav,
+.ui-page .activity-nav,
+.ui-page .settings-nav,
+.ui-page .friends-nav,
+.ui-page .analytics-nav,
+.ui-page .illustrated-nav {
+  border-radius: 10px !important;
+}
+
+.ui-page :is(.personal-content, .activity-content, .settings-content, .friends-content, .analytics-content, .illustrated-main) {
+  padding: 12px;
+}
+
+.ui-page :is(input, select, textarea):not([type='checkbox']):not([type='radio']) {
+  min-height: var(--control-height);
+  color: var(--c-text);
+  border-color: var(--c-border);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  font: inherit;
+}
+
+.ui-page :is(input, select, textarea):not([type='checkbox']):not([type='radio']):focus {
+  border-color: var(--c-accent);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--c-accent-dim);
+}
+
+.ui-page :is(button, input, select, textarea):disabled {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+.ui-toolbar,
+.ui-card-header {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.ui-card {
+  min-width: 0;
+  padding: var(--panel-padding);
+  color: var(--c-text);
+  border: 1px solid var(--c-border);
+  border-radius: var(--card-radius);
+  background: var(--c-surface);
+  box-shadow: var(--shadow);
+}
+
+.ui-table-scroll,
+.activity-table-wrap,
+.table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+
+.dark .ui-page :is(input, select, textarea):not([type='checkbox']):not([type='radio']) {
+  color: var(--c-text) !important;
+  border-color: var(--c-border) !important;
+  background: var(--c-surface-soft) !important;
+}
+
+.dark .ui-page :is(.card, .panel, .dog-card, .friend-card, .ill-card, .activity-content, .personal-content, .settings-content, .friends-content, .analytics-content, .illustrated-main) {
+  color: var(--c-text);
+  border-color: var(--c-border) !important;
+  background: var(--c-surface) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+@media (max-width: 1023px) {
+  .reference-module-nav,
+  .personal-nav,
+  .activity-nav,
+  .settings-nav,
+  .friends-nav,
+  .analytics-nav,
+  .illustrated-nav {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)) !important;
+    overflow: visible !important;
+  }
+
+  .reference-module-tab,
+  .personal-tab,
+  .activity-nav button,
+  .settings-tab,
+  .friends-nav .f-tab,
+  .analytics-nav button,
+  .illustrated-nav button {
+    width: 100%;
+    min-width: 0 !important;
+    min-height: 52px;
+    flex: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .ui-page { --panel-padding: 10px; }
+  .ui-page :is(.personal-content, .activity-content, .settings-content, .friends-content, .analytics-content, .illustrated-main) {
+    padding: 10px;
+  }
+  .ui-toolbar { align-items: stretch; }
+  .ui-toolbar > :not(button) { min-width: 0; }
+  .reference-module-nav,
+  .personal-nav,
+  .activity-nav,
+  .settings-nav,
+  .friends-nav,
+  .analytics-nav,
+  .illustrated-nav {
+    padding: 8px !important;
+    gap: 5px !important;
+  }
+}
+
+/* Compact control rhythm shared by every farm and ranch route. */
+.ui-page :is(.page-hero h1, .ill-heading h1, .shop-title h1) {
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.ui-page :is(.personal-content, .activity-content, .settings-content, .friends-content, .analytics-content, .illustrated-main) {
+  padding: 10px !important;
+}
+
+.ui-page :is(.ill-fbtn, .ill-action-button:not(.ui-refresh-control), .shop-tabs button, .friend-filter-button, .visitor-filter-button, .skins-status-filter button, .skins-slot-tabs button, .bag-category-tabs button, .solar-season-tabs button, .catalog-tabs button, .muge-tabs button, .metric-tabs button, .mall-filters__chips button, .task-tabs button) {
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 4px 8px !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+}
+
+.ui-page :is(button[class*="refresh"]:not(.wx-refresh-modal-close), .page-hero-refresh, .ui-refresh-control) {
+  display: inline-flex;
+  min-height: 28px !important;
+  height: 28px !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px !important;
+  color: #2f70d7 !important;
+  border: 1px solid #c9daf8 !important;
+  border-radius: 6px !important;
+  background: #f4f8ff !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.ui-page :is(button[class*="refresh"]:not(.wx-refresh-modal-close), .page-hero-refresh, .ui-refresh-control):hover:not(:disabled) {
+  color: #1f5eb8 !important;
+  border-color: #a9c7f2 !important;
+  background: #eaf2ff !important;
+}
+
+.ui-page :is(button[class*="refresh"]:not(.wx-refresh-modal-close), .page-hero-refresh, .ui-refresh-control):disabled {
+  cursor: wait;
+  opacity: .56;
+}
+
+.ui-page :is(.activity-refresh-button, .activity-header__refresh, .refresh-button, .catalog-refresh, .collection-refresh) {
+  width: 28px !important;
+  min-width: 28px !important;
+  flex-basis: 28px !important;
+  padding: 0 !important;
+}
+
+.ui-page .farm-panel > .rounded-lg.bg-white {
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.ui-page .farm-panel > .rounded-lg.bg-white > .border-b,
+.ui-page .farm-panel > .rounded-lg.bg-white > .p-4 {
+  padding: 12px !important;
+}
+
+.ui-page .farm-panel.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 12px !important;
+}
+
+::selection {
+  color: #173a69;
+  background: #cfe2ff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  .ui-page :is(.personal-content, .activity-content, .settings-content, .friends-content, .analytics-content, .illustrated-main) {
+    padding: 8px !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .ui-page :is(.ill-fbtn, .ill-action-button:not(.ui-refresh-control), .shop-tabs button, .friend-filter-button, .visitor-filter-button, .skins-status-filter button, .skins-slot-tabs button, .bag-category-tabs button, .solar-season-tabs button, .catalog-tabs button, .muge-tabs button, .metric-tabs button, .mall-filters__chips button, .task-tabs button) {
+    min-height: 32px !important;
+    height: 32px !important;
+  }
+
+  .ui-page :is(button[class*="refresh"]:not(.wx-refresh-modal-close), .page-hero-refresh, .ui-refresh-control) {
+    min-height: 32px !important;
+    height: 32px !important;
+  }
+
+  .ui-page :is(.activity-refresh-button, .activity-header__refresh, .refresh-button, .catalog-refresh, .collection-refresh) {
+    width: 32px !important;
+    min-width: 32px !important;
+    flex-basis: 32px !important;
+  }
+}
+
+/* Keep the farm dashboard's dense, scannable rhythm on its overview cards. */
+.ui-page .dash {
+  gap: 10px;
+}
+
+.ui-page .dash .cards,
+.ui-page .dash .dashboard-lower,
+.ui-page .ranch-overview .overview-top,
+.ui-page .ranch-overview .overview-main {
+  gap: 10px;
+}
+
+.ui-page .dash .cards > .card,
+.ui-page .ranch-overview .overview-top > .overview-card {
+  min-height: 148px;
+  padding: 10px;
+}
+
+.ui-page .dash .dashboard-lower .log-card,
+.ui-page .ranch-overview .overview-main .log-card {
+  padding: 10px;
+}
+
+.ui-page .dash .log-toolbar .card-label,
+.ui-page .ranch-overview .log-toolbar h3,
+.ui-page .dash .section-label {
+  font-size: 15px;
+}
+
+.ui-page .dash .filt .select-trigger,
+.ui-page .dash .filt-kw .field-input {
+  height: 28px;
+  min-height: 28px;
+  line-height: 26px;
+}
+
+.ui-page .dash .log-icon-btn {
+  width: 30px;
+  min-height: 28px;
+  height: 28px;
+  flex-basis: 30px;
+}
+
+@media (max-width: 720px) {
+  .ui-page .dash .cards > .card,
+  .ui-page .ranch-overview .overview-top > .overview-card {
+    min-height: 0;
+  }
+
+  .ui-page .dash .log-card,
+  .ui-page .ranch-overview .overview-main .log-card {
+    padding: 8px;
+  }
+}

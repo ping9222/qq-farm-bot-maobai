@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "extractedAt": "2026-09-10T04:36:22.045Z",
+  "mode": "read-only",
+  "scope": "超变图鉴（变异宝典）",
+  "illustrated": [
+    {
+      "id": 1040112001,
+      "param": 1040112,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·风信子",
+      "assetName": "gold/Crop_112",
+      "iconRes": "",
+      "file": "1040112_黄金·风信子_gold_Crop_112.png",
+      "found": true
+    },
+    {
+      "id": 1040025001,
+      "param": 1040025,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·银杏树苗",
+      "assetName": "gold/Crop_25",
+      "iconRes": "",
+      "file": "1040025_黄金·银杏树苗_gold_Crop_25.png",
+      "found": true
+    },
+    {
+      "id": 1040121001,
+      "param": 1040121,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·蔷薇",
+      "assetName": "gold/Crop_121",
+      "iconRes": "",
+      "file": "1040121_黄金·蔷薇_gold_Crop_121.png",
+      "found": true
+    },
+    {
+      "id": 1040109001,
+      "param": 1040109,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·蝴蝶兰",
+      "assetName": "gold/Crop_109",
+      "iconRes": "",
+      "file": "1040109_黄金·蝴蝶兰_gold_Crop_109.png",
+      "found": true
+    },
+    {
+      "id": 1041135001,
+      "param": 1041135,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·艾草",
+      "assetName": "gold/Crop_1135",
+      "iconRes": "",
+      "file": "1041135_黄金·艾草_gold_Crop_1135.png",
+      "found": true
+    },
+    {
+      "id": 1040224001,
+      "param": 1040224,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·昙花",
+      "assetName": "gold/Crop_224",
+      "iconRes": "",
+      "file": "1040224_黄金·昙花_gold_Crop_224.png",
+      "found": true
+    },
+    {
+      "id": 1040249001,
+      "param": 1040249,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·荷包牡丹",
+      "assetName": "gold/Crop_249",
+      "iconRes": "",
+      "file": "1040249_黄金·荷包牡丹_gold_Crop_249.png",
+      "found": true
+    },
+    {
+      "id": 1040046001,
+      "param": 1040046,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·爱心果",
+      "assetName": "gold/Crop_46",
+      "iconRes": "",
+      "file": "1040046_黄金·爱心果_gold_Crop_46.png",
+      "found": true
+    },
+    {
+      "id": 1040184001,
+      "param": 1040184,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·卡特兰",
+      "assetName": "gold/Crop_184",
+      "iconRes": "",
+      "file": "1040184_黄金·卡特兰_gold_Crop_184.png",
+      "found": true
+    },
+    {
+      "id": 1040193001,
+      "param": 1040193,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·红云飞片",
+      "assetName": "gold/Crop_193",
+      "iconRes": "",
+      "file": "1040193_黄金·红云飞片_gold_Crop_193.png",
+      "found": true
+    },
+    {
+      "id": 1040256001,
+      "param": 1040256,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·石竹花",
+      "assetName": "gold/Crop_256",
+      "iconRes": "",
+      "file": "1040256_黄金·石竹花_gold_Crop_256.png",
+      "found": true
+    },
+    {
+      "id": 1040261001,
+      "param": 1040261,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·针垫花",
+      "assetName": "gold/Crop_261",
+      "iconRes": "",
+      "file": "1040261_黄金·针垫花_gold_Crop_261.png",
+      "found": true
+    },
+    {
+      "id": 1040257001,
+      "param": 1040257,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·孔雀草",
+      "assetName": "gold/Crop_257",
+      "iconRes": "",
+      "file": "1040257_黄金·孔雀草_gold_Crop_257.png",
+      "found": true
+    },
+    {
+      "id": 1040258001,
+      "param": 1040258,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·欧石楠",
+      "assetName": "gold/Crop_258",
+      "iconRes": "",
+      "file": "1040258_黄金·欧石楠_gold_Crop_258.png",
+      "found": true
+    },
+    {
+      "id": 1040304001,
+      "param": 1040304,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·黄金果",
+      "assetName": "gold/Crop_304",
+      "iconRes": "",
+      "file": "1040304_黄金·黄金果_gold_Crop_304.png",
+      "found": true
+    },
+    {
+      "id": 1040416001,
+      "param": 1040416,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·哈哈南瓜",
+      "assetName": "gold/Crop_416",
+      "iconRes": "",
+      "file": "1040416_黄金·哈哈南瓜_gold_Crop_416.png",
+      "found": true
+    },
+    {
+      "id": 49001001,
+      "param": 49001,
+      "type": "活动果实",
+      "illustratedType": "超变图鉴",
+      "name": "哈哈小南瓜",
+      "assetName": "Crop_9001",
+      "iconRes": "",
+      "file": "49001_哈哈小南瓜_Crop_9001.png",
+      "found": true
+    },
+    {
+      "id": 1049001001,
+      "param": 1049001,
+      "type": "活动果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·哈哈小南瓜",
+      "assetName": "gold/Crop_9001",
+      "iconRes": "",
+      "file": "1049001_黄金·哈哈小南瓜_gold_Crop_9001.png",
+      "found": true
+    },
+    {
+      "id": 204002001,
+      "param": 204002,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "哈哈南瓜塔",
+      "assetName": "Crop_8001",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_1/spriteFrame",
+      "file": "204002_哈哈南瓜塔_icon_skin_tower_1.png",
+      "found": true
+    },
+    {
+      "id": 204003001,
+      "param": 204003,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·哈哈南瓜塔",
+      "assetName": "gold/Crop_8001",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_1_1/spriteFrame",
+      "file": "204003_黄金·哈哈南瓜塔_icon_skin_tower_1_1.png",
+      "found": true
+    },
+    {
+      "id": 40804001,
+      "param": 40804,
+      "type": "活动果实",
+      "illustratedType": "超变图鉴",
+      "name": "绵绵糖果",
+      "assetName": "Crop_804",
+      "iconRes": "",
+      "file": "40804_绵绵糖果_Crop_804.png",
+      "found": true
+    },
+    {
+      "id": 1040167001,
+      "param": 1040167,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·欢乐糖果",
+      "assetName": "gold/Crop_167",
+      "iconRes": "",
+      "file": "1040167_黄金·欢乐糖果_gold_Crop_167.png",
+      "found": true
+    },
+    {
+      "id": 1040185001,
+      "param": 1040185,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·似何莲",
+      "assetName": "gold/Crop_185",
+      "iconRes": "",
+      "file": "1040185_黄金·似何莲_gold_Crop_185.png",
+      "found": true
+    },
+    {
+      "id": 1040267001,
+      "param": 1040267,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·地涌金莲",
+      "assetName": "gold/Crop_267",
+      "iconRes": "",
+      "file": "1040267_黄金·地涌金莲_gold_Crop_267.png",
+      "found": true
+    },
+    {
+      "id": 1040133001,
+      "param": 1040133,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·凤仙花",
+      "assetName": "gold/Crop_133",
+      "iconRes": "",
+      "file": "1040133_黄金·凤仙花_gold_Crop_133.png",
+      "found": true
+    },
+    {
+      "id": 1040176001,
+      "param": 1040176,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·金银花",
+      "assetName": "gold/Crop_176",
+      "iconRes": "",
+      "file": "1040176_黄金·金银花_gold_Crop_176.png",
+      "found": true
+    },
+    {
+      "id": 1040186001,
+      "param": 1040186,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·米兰",
+      "assetName": "gold/Crop_186",
+      "iconRes": "",
+      "file": "1040186_黄金·米兰_gold_Crop_186.png",
+      "found": true
+    },
+    {
+      "id": 1040251001,
+      "param": 1040251,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·鹭草",
+      "assetName": "gold/Crop_251",
+      "iconRes": "",
+      "file": "1040251_黄金·鹭草_gold_Crop_251.png",
+      "found": true
+    },
+    {
+      "id": 1041044001,
+      "param": 1041044,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·繁星花",
+      "assetName": "gold/Crop_1044",
+      "iconRes": "",
+      "file": "1041044_黄金·繁星花_gold_Crop_1044.png",
+      "found": true
+    },
+    {
+      "id": 1041038001,
+      "param": 1041038,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·香彩雀",
+      "assetName": "gold/Crop_1038",
+      "iconRes": "",
+      "file": "1041038_黄金·香彩雀_gold_Crop_1038.png",
+      "found": true
+    },
+    {
+      "id": 1041474001,
+      "param": 1041474,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·荷青花",
+      "assetName": "gold/Crop_1474",
+      "iconRes": "",
+      "file": "1041474_黄金·荷青花_gold_Crop_1474.png",
+      "found": true
+    },
+    {
+      "id": 1040243001,
+      "param": 1040243,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·芹叶铁线莲",
+      "assetName": "gold/Crop_243",
+      "iconRes": "",
+      "file": "1040243_黄金·芹叶铁线莲_gold_Crop_243.png",
+      "found": true
+    },
+    {
+      "id": 1041134001,
+      "param": 1041134,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·菖蒲",
+      "assetName": "gold/Crop_1134",
+      "iconRes": "",
+      "file": "1041134_黄金·菖蒲_gold_Crop_1134.png",
+      "found": true
+    },
+    {
+      "id": 1046127001,
+      "param": 1046127,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·凌霄花",
+      "assetName": "gold/Crop_6127",
+      "iconRes": "",
+      "file": "1046127_黄金·凌霄花_gold_Crop_6127.png",
+      "found": true
+    },
+    {
+      "id": 1041032001,
+      "param": 1041032,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·琉璃宝荷",
+      "assetName": "gold/Crop_1032",
+      "iconRes": "",
+      "file": "1041032_黄金·琉璃宝荷_gold_Crop_1032.png",
+      "found": true
+    },
+    {
+      "id": 46109001,
+      "param": 46109,
+      "type": "活动果实",
+      "illustratedType": "超变图鉴",
+      "name": "荷花",
+      "assetName": "Crop_6109",
+      "iconRes": "",
+      "file": "46109_荷花_Crop_6109.png",
+      "found": true
+    },
+    {
+      "id": 1046109001,
+      "param": 1046109,
+      "type": "活动果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·荷花",
+      "assetName": "gold/Crop_6109",
+      "iconRes": "",
+      "file": "1046109_黄金·荷花_gold_Crop_6109.png",
+      "found": true
+    },
+    {
+      "id": 204004001,
+      "param": 204004,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "月华宝荷",
+      "assetName": "Crop_8002",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_2/spriteFrame",
+      "file": "204004_月华宝荷_icon_skin_tower_2.png",
+      "found": true
+    },
+    {
+      "id": 204005001,
+      "param": 204005,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·月华宝荷",
+      "assetName": "gold/Crop_8002",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_2_1/spriteFrame",
+      "file": "204005_黄金·月华宝荷_icon_skin_tower_2_1.png",
+      "found": true
+    },
+    {
+      "id": 1041221001,
+      "param": 1041221,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·青梅",
+      "assetName": "gold/Crop_1221",
+      "iconRes": "",
+      "file": "1041221_黄金·青梅_gold_Crop_1221.png",
+      "found": true
+    },
+    {
+      "id": 1040264001,
+      "param": 1040264,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·帝王血",
+      "assetName": "gold/Crop_264",
+      "iconRes": "",
+      "file": "1040264_黄金·帝王血_gold_Crop_264.png",
+      "found": true
+    },
+    {
+      "id": 1040108001,
+      "param": 1040108,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·铃兰",
+      "assetName": "gold/Crop_108",
+      "iconRes": "",
+      "file": "1040108_黄金·铃兰_gold_Crop_108.png",
+      "found": true
+    },
+    {
+      "id": 1046032001,
+      "param": 1046032,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·月见草",
+      "assetName": "gold/Crop_6032",
+      "iconRes": "",
+      "file": "1046032_黄金·月见草_gold_Crop_6032.png",
+      "found": true
+    },
+    {
+      "id": 1041251001,
+      "param": 1041251,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·紫茉莉",
+      "assetName": "gold/Crop_1251",
+      "iconRes": "",
+      "file": "1041251_黄金·紫茉莉_gold_Crop_1251.png",
+      "found": true
+    },
+    {
+      "id": 1041050001,
+      "param": 1041050,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·萱草",
+      "assetName": "gold/Crop_1050",
+      "iconRes": "",
+      "file": "1041050_黄金·萱草_gold_Crop_1050.png",
+      "found": true
+    },
+    {
+      "id": 1041404001,
+      "param": 1041404,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·月光花",
+      "assetName": "gold/Crop_1404",
+      "iconRes": "",
+      "file": "1041404_黄金·月光花_gold_Crop_1404.png",
+      "found": true
+    },
+    {
+      "id": 1041037001,
+      "param": 1041037,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·银星海棠",
+      "assetName": "gold/Crop_1037",
+      "iconRes": "",
+      "file": "1041037_黄金·银星海棠_gold_Crop_1037.png",
+      "found": true
+    },
+    {
+      "id": 1041353001,
+      "param": 1041353,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·紫薇",
+      "assetName": "gold/Crop_1353",
+      "iconRes": "",
+      "file": "1041353_黄金·紫薇_gold_Crop_1353.png",
+      "found": true
+    },
+    {
+      "id": 1041380001,
+      "param": 1041380,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·梧桐",
+      "assetName": "gold/Crop_1380",
+      "iconRes": "",
+      "file": "1041380_黄金·梧桐_gold_Crop_1380.png",
+      "found": true
+    },
+    {
+      "id": 1040129001,
+      "param": 1040129,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·勿忘我",
+      "assetName": "gold/Crop_129",
+      "iconRes": "",
+      "file": "1040129_黄金·勿忘我_gold_Crop_129.png",
+      "found": true
+    },
+    {
+      "id": 1040375001,
+      "param": 1040375,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·木槿",
+      "assetName": "gold/Crop_375",
+      "iconRes": "",
+      "file": "1040375_黄金·木槿_gold_Crop_375.png",
+      "found": true
+    },
+    {
+      "id": 1049003001,
+      "param": 1049003,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·星语铃花",
+      "assetName": "gold/Crop_9003",
+      "iconRes": "",
+      "file": "1049003_黄金·星语铃花_gold_Crop_9003.png",
+      "found": true
+    },
+    {
+      "id": 204006001,
+      "param": 204006,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "蝶梦星铃",
+      "assetName": "Crop_8003",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_3/spriteFrame",
+      "file": "204006_蝶梦星铃_icon_skin_tower_3.png",
+      "found": true
+    },
+    {
+      "id": 204007001,
+      "param": 204007,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·蝶梦星铃",
+      "assetName": "gold/Crop_8003",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_3_1/spriteFrame",
+      "file": "204007_黄金·蝶梦星铃_icon_skin_tower_3_1.png",
+      "found": true
+    },
+    {
+      "id": 204008001,
+      "param": 204008,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "比熊棉花糖",
+      "assetName": "Crop_8004",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_4/spriteFrame",
+      "file": "204008_比熊棉花糖_icon_skin_tower_4.png",
+      "found": true
+    },
+    {
+      "id": 1040516001,
+      "param": 1040516,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·狗尾草",
+      "assetName": "gold/Crop_516",
+      "iconRes": "",
+      "file": "1040516_黄金·狗尾草_gold_Crop_516.png",
+      "found": true
+    },
+    {
+      "id": 1045995001,
+      "param": 1045995,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·芦苇",
+      "assetName": "gold/Crop_5995",
+      "iconRes": "",
+      "file": "1045995_黄金·芦苇_gold_Crop_5995.png",
+      "found": true
+    },
+    {
+      "id": 1041625001,
+      "param": 1041625,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·枸杞",
+      "assetName": "gold/Crop_1625",
+      "iconRes": "",
+      "file": "1041625_黄金·枸杞_gold_Crop_1625.png",
+      "found": true
+    },
+    {
+      "id": 1040154001,
+      "param": 1040154,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·月桂花",
+      "assetName": "gold/Crop_154",
+      "iconRes": "",
+      "file": "1040154_黄金·月桂花_gold_Crop_154.png",
+      "found": true
+    },
+    {
+      "id": 1041072001,
+      "param": 1041072,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·寒兰",
+      "assetName": "gold/Crop_1072",
+      "iconRes": "",
+      "file": "1041072_黄金·寒兰_gold_Crop_1072.png",
+      "found": true
+    },
+    {
+      "id": 1049004001,
+      "param": 1049004,
+      "type": "黄金果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·泡泡棉花糖",
+      "assetName": "gold/Crop_9004",
+      "iconRes": "",
+      "file": "1049004_黄金·泡泡棉花糖_gold_Crop_9004.png",
+      "found": true
+    },
+    {
+      "id": 204009001,
+      "param": 204009,
+      "type": "装扮果实",
+      "illustratedType": "超变图鉴",
+      "name": "黄金·比熊棉花糖",
+      "assetName": "gold/Crop_8004",
+      "iconRes": "gui/texture/skinIcon/icon_skin_tower_4_1/spriteFrame",
+      "file": "204009_黄金·比熊棉花糖_icon_skin_tower_4_1.png",
+      "found": true
+    }
+  ],
+  "effects": [
+    {
+      "id": 2,
+      "name": "爱心",
+      "icon": "gui/texture/mutant/icon/love/spriteFrame",
+      "file": "2_爱心.png"
+    },
+    {
+      "id": 3,
+      "name": "暗化",
+      "icon": "gui/texture/mutant/icon/dark/spriteFrame",
+      "file": "3_暗化.png"
+    },
+    {
+      "id": 6,
+      "name": "哈哈",
+      "icon": "gui/texture/mutant/icon/haha/spriteFrame",
+      "file": "6_哈哈.png"
+    },
+    {
+      "id": 4,
+      "name": "湿润",
+      "icon": "gui/texture/mutant/icon/moist/spriteFrame",
+      "file": "4_湿润.png"
+    },
+    {
+      "id": 1,
+      "name": "冰冻",
+      "icon": "gui/texture/mutant/icon/frozen/spriteFrame",
+      "file": "1_冰冻.png"
+    },
+    {
+      "id": 5,
+      "name": "黄金",
+      "icon": "gui/texture/mutant/icon/golden/spriteFrame",
+      "file": "5_黄金.png"
+    },
+    {
+      "id": 7,
+      "name": "塔塔",
+      "icon": "gui/texture/mutant/icon/tata/spriteFrame",
+      "file": "7_塔塔.png"
+    },
+    {
+      "id": 8,
+      "name": "荷华",
+      "icon": "gui/texture/mutant/icon/lotus/spriteFrame",
+      "file": "8_荷华.png"
+    },
+    {
+      "id": 10,
+      "name": "绵绵",
+      "icon": "gui/texture/mutant/icon/mian/spriteFrame",
+      "file": "10_绵绵.png"
+    },
+    {
+      "id": 11,
+      "name": "蝶梦",
+      "icon": "gui/texture/mutant/icon/butterfly/spriteFrame",
+      "file": "11_蝶梦.png"
+    },
+    {
+      "id": 9,
+      "name": "月华",
+      "icon": "gui/texture/mutant/icon/moon/spriteFrame",
+      "file": "9_月华.png"
+    }
+  ],
+  "counts": {
+    "illustrated": 62,
+    "illustratedExported": 62,
+    "illustratedMissing": 0,
+    "effects": 11,
+    "effectsExported": 11,
+    "effectsMissing": 0,
+    "errors": 0
+  },
+  "missing": {
+    "illustratedItems": [],
+    "effects": []
+  },
+  "errors": [],
+  "sources": {
+    "illustrated": "https://cdn-resource.nqf.qq.com/release/remote/delayRes/import/7b/7bad4a69-23c1-41fa-bb56-7a6cc7fc380f.db04b.json",
+    "mutantEffect": "https://cdn-resource.nqf.qq.com/release/remote/delayRes/import/0e/0eca6123-c4b2-42cd-afc1-af6cc50a653e.669c9.json",
+    "itemInfo": "https://cdn-resource.nqf.qq.com/release/remote/delayRes/import/54/54da07c3-8a3c-44fb-b50f-79af4a2ed78a.3e4cc.json"
+  },
+  "outputDir": "C:\\Users\\Administrator\\Documents\\QQ农场作物缓存\\activity-data\\mutant-icons",
+  "note": "PNG 文件来自 QQ 农场客户端 Cocos 资源缓存；本流程不调用账号操作接口。"
+}

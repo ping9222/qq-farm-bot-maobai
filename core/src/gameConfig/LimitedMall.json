@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1027,
+    "name": "千星每日礼包",
+    "slot_type": "礼包商店",
+    "items": "29003:1;80011:2;80001:2",
+    "price": "1004:25",
+    "start_time": "2026-07-29 10:00:00",
+    "end_time": "2026-08-27 23:59:59",
+    "FirstReward": null,
+    "discount": "7.4折",
+    "goods_type": "普通商品",
+    "restriction": {
+      "typet": 1,
+      "times": 2
+    }
+  },
+  {
+    "id": 1028,
+    "name": "千星礼包",
+    "slot_type": "礼包商店",
+    "items": "29003:1;80011:2;80001:2",
+    "price": "1004:25",
+    "start_time": "2026-07-29 10:00:00",
+    "end_time": "2026-08-27 23:59:59",
+    "FirstReward": null,
+    "discount": "7.4折",
+    "goods_type": "普通商品",
+    "restriction": {
+      "typet": 4,
+      "times": 10
+    }
+  },
+  {
+    "id": 1029,
+    "name": "千星礼包",
+    "slot_type": "礼包商店",
+    "items": "29003:1;80011:2;80001:2",
+    "price": "1002:25",
+    "start_time": "2026-07-29 10:00:00",
+    "end_time": "2026-08-27 23:59:59",
+    "FirstReward": null,
+    "discount": "7.4折",
+    "goods_type": "普通商品",
+    "restriction": {
+      "typet": 4,
+      "times": 3
+    }
+  },
+  {
+    "id": 1031,
+    "name": "雷雨每日礼包",
+    "slot_type": "礼包商店",
+    "items": "5002:1",
+    "price": "1004:36",
+    "start_time": "2026-08-26 10:00:00",
+    "end_time": "2026-09-08 23:59:59",
+    "FirstReward": null,
+    "discount": "5折",
+    "goods_type": "普通商品",
+    "restriction": {
+      "typet": 1,
+      "times": 2
+    }
+  },
+  {
+    "id": 1032,
+    "name": "雷雨礼包",
+    "slot_type": "礼包商店",
+    "items": "5002:1",
+    "price": "1004:36",
+    "start_time": "2026-08-26 10:00:00",
+    "end_time": "2026-09-08 23:59:59",
+    "FirstReward": null,
+    "discount": "5折",
+    "goods_type": "普通商品",
+    "restriction": {
+      "typet": 4,
+      "times": 5
+    }
+  }
+]

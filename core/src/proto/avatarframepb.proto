@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+package gamepb.avatarframepb;
+
+message AvatarFramesOwnedRequest {
+  int32 type = 1;           // 1=头像框，2=铭牌
+}
+
+message AvatarFrameOwned {
+    int64 frame_cfg_id = 1;
+    int64 level = 2;
+    int64 unknown_3 = 3;
+    int64 count = 4;
+}
+
+message AvatarFramesOwnedReply {
+    repeated AvatarFrameOwned frames = 1;
+}
+
+// 穿戴头像框
+// 抓包验证: body 6字节 WASM加密, 两字段均为 frame_cfg_id
+// field1=201(当前穿戴的框), field2=301(要穿戴的框)
+message UpdateEquipReq {
+    int64 from_frame_cfg_id = 1;   // 当前穿戴的头像框ID
+    int64 to_frame_cfg_id = 2;     // 要穿戴的头像框ID
+}
+
+// 铭牌使用独立的 Equip/Unequip 方法，body 只有目标铭牌 ID。
+message NameplateEquipRequest {
+    int64 frame_cfg_id = 1;
+}
+
+message UpdateEquipResp {}
+
+message UnequipRequest {
+    AvatarFrameOwned frame = 1;
+}
+
+message UnequipReply {}

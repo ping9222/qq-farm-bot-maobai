@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+package gamepb.dogpb;
+
+import "corepb.proto";
+
+message DogInfo {
+  int64 id = 1;
+  string name = 2;
+  int64 price = 3;
+  int64 status = 4;
+  int64 level = 5;
+  int64 field_6 = 6;
+  int64 owned = 7;
+  int64 field_10 = 10;
+  repeated DogSkin skins = 12;
+}
+message DogSkin {
+  int64 id = 1;
+  int64 field_2 = 2;
+  int64 equipped = 3;
+}
+message DogItem { int64 id = 1; int64 duration = 2; int64 status = 3; }
+message DogSkillUsage { int64 skill_id = 1; int64 used_count = 2; int64 daily_limit = 3; int64 dog_id = 4; }
+message GetDogInfoRequest { int64 host_gid = 1; }
+message GetDogInfoReply {
+  repeated DogInfo dogs = 1;
+  int64 current_dog_id = 2;
+  int64 protect_time = 3;
+  int64 max_protect_time = 4;
+  repeated DogItem items = 5;
+  int64 field_6 = 6;
+  int64 pending_gift_count = 7;
+  repeated DogSkillUsage skill_usages = 8;
+}
+message ActivateDogRequest { int64 dog_id = 1; }
+message ActivateDogReply { DogInfo dog = 1; }
+message SetDogCustomNameRequest { int64 dog_id = 1; string custom_name = 2; }
+message EquipDogSkinRequest { int64 skin_id = 1; int64 field_2 = 2; int64 dog_id = 3; }
+message DogSkinChangeNotify { int64 dog_id = 1; DogSkin skin = 2; }
+message DeployDogRequest { int64 dog_id = 1; }
+message DeployDogReply { int64 dog_id = 1; }
+message WithdrawDogRequest {}
+message WithdrawDogReply { int64 dog_id = 1; }
+message AddFoodRequest { int64 item_id = 1; int64 count = 2; }
+message AddFoodReply { int64 protect_time = 1; }
+message ClaimSkillGiftsRequest {}
+message ClaimSkillGiftsReply { corepb.Item item = 1; int64 claimed_count = 3; }
+message GetProtectLogsRequest { int64 field_1 = 1; int64 count = 2; int64 field_3 = 3; }

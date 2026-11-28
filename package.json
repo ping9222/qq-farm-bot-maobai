@@ -1,0 +1,31 @@
+ {
+  "name": "qq-farm-bot-ui",
+  "packageManager": "pnpm@10.30.2",
+  "scripts": {
+    "dev:core": "pnpm -C core dev",
+    "dev:web": "pnpm -C web dev",
+    "dev:yyb": "go run ./yyb-go/cmd/yyb-go -resource-root ./yyb-go/resource",
+    "dev": "pnpm build:web && pnpm dev:core",
+    "dev:all": "node scripts/dev-all.js",
+    "lint": "pnpm lint:core && pnpm lint:web",
+    "lint:core": "pnpm -C core lint",
+    "lint:web": "pnpm -C web lint",
+    "build:web": "pnpm -C web build",
+    "build:core:ts": "node scripts/build-core-typescript.js",
+    "build": "pnpm build:web",
+    "validate:config": "node scripts/validate-game-config.js",
+    "audit:protocol": "node scripts/audit-protocol-capture.js",
+    "decode:protocol": "node scripts/decode-protocol-capture.js",
+    "test:smoke": "node scripts/smoke-admin-server.js",
+    "perf:capture": "node scripts/account-performance.js",
+    "test:core": "pnpm -C core test",
+    "test:regression": "pnpm build:core:ts && pnpm test:core && pnpm build:web && pnpm validate:config && pnpm test:smoke",
+    "assets:check": "node scripts/update-game-assets.js --input core/src/gameConfig",
+    "assets:apply": "node scripts/update-game-assets.js --input core/src/gameConfig --apply",
+    "package:win": "pnpm build:web && pnpm -C core build:win",
+    "package:linux": "pnpm build:web && pnpm -C core build:linux",
+    "package:mac": "pnpm build:web && pnpm -C core build:mac",
+    "package:release": "pnpm build:web && pnpm -C core build:release",
+    "install:all": "pnpm install -r"
+  }
+}

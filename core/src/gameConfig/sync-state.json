@@ -1,0 +1,18 @@
+{
+    "imageSchemaVersion": 2,
+    "itemInfoUrl": "https://cdn-resource.nqf.qq.com/release/remote/delayRes/import/18/189bb224-52ef-4ba3-a420-efa64dccf0b2.2cccc.json",
+    "plantUrl": "https://cdn-resource.nqf.qq.com/release/remote/delayRes/import/b1/b1381dfd-bddf-40f3-91b9-35ebc6f31b37.d2adb.json",
+    "plantBundleUrl": "https://cdn-resource.nqf.qq.com/release/remote/plant/config.c75e6.json",
+    "extraResBundleUrl": "https://cdn-resource.nqf.qq.com/release/remote/extraRes/config.7e721.json",
+    "officialItemCount": 1183,
+    "officialPlantCount": 325,
+    "mergedItemCount": 1191,
+    "mergedPlantCount": 326,
+    "imageCount": 982,
+    "seedImageCount": 247,
+    "itemImageCount": 735,
+    "bundledImageCount": 5,
+    "missingImageCount": 207,
+    "imageErrorCount": 0,
+    "syncedAt": "2026-11-25T04:23:23.437Z"
+}

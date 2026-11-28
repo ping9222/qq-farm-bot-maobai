@@ -1,0 +1,15 @@
+:root { --ranch-shadow:0 1px 3px #00000005; --ranch-card-radius:8px; --ranch-control-radius:6px; --ranch-blue-soft:color-mix(in srgb,var(--c-accent) 10%,var(--c-surface)); --ranch-danger:#dc5555; --ranch-danger-soft:color-mix(in srgb,#dc5555 9%,var(--c-surface)); --ranch-warning:#c38b22; --ranch-warning-soft:color-mix(in srgb,#c38b22 10%,var(--c-surface)); --fw-500:500; --fw-600:600; --fw-650:650; --fw-700:700; }
+.ranch-page { min-width:0; font-size:13px; color:var(--c-text); }
+.ranch-page input { min-height:28px; padding:4px 8px; color:var(--c-text); border:1px solid var(--c-border); border-radius:6px; background:var(--c-surface); font:inherit; font-size:12px; }
+.ranch-page .farm-card { border:1px solid var(--c-border); background:var(--c-surface); border-radius:8px; overflow:visible; }
+.ranch-page h3 { font-size:15px; }
+.ranch-page .pen { --pen-bg:var(--c-surface); --pen-line:var(--c-border); --pen-ink:var(--c-accent); --pen-chip:var(--ranch-blue-soft); border-radius:8px; }
+.ranch-page .pen__animal { height:88px; }
+.ranch-page .pen__animal img { max-height:80px; }
+.ranch-page .pen__name { font-size:14px; }
+.ranch-page .pen__rounds .is-done { background:var(--c-accent); }
+.ranch-page .pen__foot button:last-child[aria-label^="放生"] { color:var(--ranch-danger); background:transparent; border-color:transparent; }
+.ranch-page .pen-group-title { display:flex;align-items:center;justify-content:space-between;margin:0 0 12px;padding:0;font-size:14px; }
+.ranch-page .pen-group + .pen-group { margin-top:16px; }
+.ranch-dialog input { width:100px; min-height:28px; padding:4px 8px; color:var(--c-text); border:1px solid var(--c-border); border-radius:6px; background:var(--c-surface); font:inherit; }
+@media(max-width:640px){.ranch-page{font-size:12px}.ranch-page h3{font-size:14px}.ranch-page .ranch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ranch-page .pen__name{font-size:13px}.ranch-page .ranch-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.ranch-page .ranch-actions button{min-width:0}.ranch-page .book-toolbar{flex-wrap:wrap}}

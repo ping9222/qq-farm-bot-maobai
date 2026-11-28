@@ -1,0 +1,135 @@
+{
+  "currentLevel": 20,
+  "currentPoints": 5360,
+  "nextLevelNeedPoints": 5880,
+  "serverDirectCurrentBonuses": [
+    {
+      "id": 1001,
+      "name": "收获经验加成",
+      "rawValue": 450,
+      "displayValue": "4.5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "id": 1002,
+      "name": "节省10%肥料触发率",
+      "rawValue": 250,
+      "displayValue": "2.5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "id": 1003,
+      "name": "黄金产量固增",
+      "rawValue": 3,
+      "displayValue": "+3",
+      "valueUnit": "固定数量"
+    },
+    {
+      "id": 1004,
+      "name": "偷菜额外翻倍触发率",
+      "rawValue": 800,
+      "displayValue": "8%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    }
+  ],
+  "staticConfigDerivedCurrentBonuses": [
+    {
+      "attribute": "收获经验加成",
+      "unlockedAtLevel": 18,
+      "rawValue": 450,
+      "displayValue": "4.5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "attribute": "偷菜额外翻倍",
+      "unlockedAtLevel": 19,
+      "rawValue": 800,
+      "displayValue": "8%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "attribute": "节省10%肥料",
+      "unlockedAtLevel": 15,
+      "rawValue": 250,
+      "displayValue": "2.5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "attribute": "黄金产量固增",
+      "unlockedAtLevel": 20,
+      "rawValue": 3,
+      "displayValue": "+3",
+      "valueUnit": "固定数量"
+    }
+  ],
+  "comparison": [
+    {
+      "attribute": "收获经验加成",
+      "serverRawValue": 450,
+      "derivedRawValue": 450,
+      "displayValue": "4.5%",
+      "valuesMatch": true
+    },
+    {
+      "attribute": "偷菜额外翻倍",
+      "serverRawValue": 800,
+      "derivedRawValue": 800,
+      "displayValue": "8%",
+      "valuesMatch": true
+    },
+    {
+      "attribute": "节省10%肥料",
+      "serverRawValue": 250,
+      "derivedRawValue": 250,
+      "displayValue": "2.5%",
+      "valuesMatch": true
+    },
+    {
+      "attribute": "黄金产量固增",
+      "serverRawValue": 3,
+      "derivedRawValue": 3,
+      "displayValue": "+3",
+      "valuesMatch": true
+    }
+  ],
+  "nextLevel": 21,
+  "serverNextLevelChangedBonuses": [
+    {
+      "id": 1001,
+      "name": "收获经验加成",
+      "rawValue": 500,
+      "displayValue": "5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    }
+  ],
+  "derivedNextLevelEffectiveBonuses": [
+    {
+      "attribute": "收获经验加成",
+      "unlockedAtLevel": 21,
+      "rawValue": 500,
+      "displayValue": "5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "attribute": "偷菜额外翻倍",
+      "unlockedAtLevel": 19,
+      "rawValue": 800,
+      "displayValue": "8%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "attribute": "节省10%肥料",
+      "unlockedAtLevel": 15,
+      "rawValue": 250,
+      "displayValue": "2.5%",
+      "valueUnit": "万分比（换算为百分比显示）"
+    },
+    {
+      "attribute": "黄金产量固增",
+      "unlockedAtLevel": 20,
+      "rawValue": 3,
+      "displayValue": "+3",
+      "valueUnit": "固定数量"
+    }
+  ]
+}

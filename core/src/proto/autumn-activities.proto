@@ -1,0 +1,144 @@
+syntax = "proto3";
+
+package gamepb.activitypb;
+
+import "corepb.proto";
+
+message AutumnWishSignPending {
+  int64 choose_id = 1;
+  int64 text_id = 2;
+  int64 day_id = 3;
+  repeated corepb.Item rewards = 4;
+}
+
+message AutumnActivityBodyWishSign {
+  int64 remaining_count = 1;
+  int64 activity_day = 2;
+  AutumnWishSignPending pending = 3;
+}
+
+message AutumnShareRewardDailyView {
+  int32 claimed_count = 1;
+  bool first_share_awarded = 2;
+  bool daily_reward_claimed = 3;
+  int32 claim_limit = 4;
+}
+
+message AutumnShareRewardPoolView {
+  int32 claimed_count = 1;
+  int32 claim_limit = 2;
+}
+
+message AutumnShareRewardMilestoneView {
+  int64 tier_id = 1;
+  int64 threshold = 2;
+  repeated corepb.Item rewards = 3;
+  int32 state = 4;
+}
+
+message AutumnShareRewardSummary {
+  int64 score_item_id = 1;
+  int64 current_score = 2;
+  AutumnShareRewardDailyView daily = 3;
+  AutumnShareRewardPoolView my_pool = 4;
+  repeated AutumnShareRewardMilestoneView milestones = 5;
+  int64 daily_reward = 6;
+  int64 first_share_reward = 7;
+}
+
+message AutumnActivityBodyShareReward {
+  AutumnShareRewardSummary summary = 1;
+}
+
+message AutumnActivityContent {
+  int64 activity_id = 1;
+  int64 group_id = 2;
+  int64 type = 3;
+  string name = 4;
+  bytes extra = 5;
+  int64 begin_time = 6;
+  int64 end_time = 7;
+}
+
+message AutumnActivityData {
+  AutumnActivityContent activity = 1;
+  repeated AutumnActivityData children = 2;
+  AutumnActivityBodyWishSign wish_sign = 119;
+  AutumnActivityBodyShareReward share_reward = 120;
+}
+
+message AutumnGetGroupRequest {
+  int64 group_id = 1;
+}
+
+message AutumnGetGroupReply {
+  AutumnActivityData group = 1;
+}
+
+message AutumnWishSignDrawReq {
+  int64 choose_id = 1;
+}
+
+message AutumnWishSignDrawRsp {
+  int64 text_id = 1;
+  int64 day_id = 2;
+  repeated corepb.Item rewards = 3;
+}
+
+message AutumnWishSignClaimReq {
+  int64 choose_id = 1;
+}
+
+message AutumnWishSignClaimRsp {
+  repeated corepb.Item awards = 1;
+}
+
+message AutumnShareRewardShareReq {}
+message AutumnShareRewardShareRsp { int64 granted_score = 2; }
+message AutumnShareRewardClaimMilestonesReq {}
+message AutumnShareRewardClaimMilestonesRsp {
+  repeated int64 claimed_tier_ids = 1;
+  repeated corepb.Item rewards = 2;
+}
+message AutumnShareRewardGetLogsReq {
+  int32 page = 1;
+  int32 page_size = 2;
+  int32 tab = 3;
+}
+message AutumnShareRewardLogView {
+  int64 seq = 1;
+  int32 kind = 2;
+  int64 score = 4;
+  int64 created_at = 5;
+}
+message AutumnShareRewardGetLogsRsp {
+  repeated AutumnShareRewardLogView logs = 1;
+  int32 total = 2;
+}
+message AutumnShareRewardClaimDailyReq {}
+message AutumnShareRewardClaimDailyRsp {
+  repeated corepb.Item rewards = 1;
+  int64 granted_score = 2;
+}
+
+message AutumnOperateRequest {
+  int64 activity_id = 1;
+  int64 operate_type = 2;
+  AutumnWishSignDrawReq wish_sign_draw = 151;
+  AutumnWishSignClaimReq wish_sign_claim = 152;
+  AutumnShareRewardShareReq share_reward_share = 153;
+  AutumnShareRewardClaimMilestonesReq share_reward_claim_milestones = 154;
+  AutumnShareRewardGetLogsReq share_reward_get_logs = 155;
+  AutumnShareRewardClaimDailyReq share_reward_claim_daily = 157;
+}
+
+message AutumnActivityOperateReply {
+  int64 activity_id = 1;
+  int64 operate_type = 2;
+  AutumnWishSignDrawRsp wish_sign_draw = 151;
+  AutumnWishSignClaimRsp wish_sign_claim = 152;
+  AutumnShareRewardShareRsp share_reward_share = 153;
+  AutumnShareRewardClaimMilestonesRsp share_reward_claim_milestones = 154;
+  AutumnShareRewardGetLogsRsp share_reward_get_logs = 155;
+  AutumnShareRewardClaimDailyRsp share_reward_claim_daily = 157;
+}

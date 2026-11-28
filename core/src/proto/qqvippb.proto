@@ -1,0 +1,89 @@
+syntax = "proto3";
+
+package gamepb.qqvippb;
+
+import "corepb.proto";
+
+// ============ QQ会员服务 ============
+// 服务端实际 RPC 6 个 + 推送 NTF 2 个，全部对照小程序 milo.ts.js 反编译 todo
+//
+//   1. GetDailyGiftStatus    (旧版每日礼包状态)
+//   2. ClaimDailyGift        (旧版领取每日礼包)
+//   3. GetQQVipRewardsStatus (新版主用：拉状态 + active_configs 档位列表)
+//   4. ClaimQQVipRewards     (新版主用：传 config_ids[] 一次性领取所有档位)
+//   5. MarkQQVipRedpointViewed (清红点)
+//   6. RefreshVipInfo        (从开通页返回后强制刷新)
+//   推送:
+//   - DailyGiftStatusChangedNTF { can_claim }
+//   - VipInfoUpdatedNTF (空)
+// ====================================================================
+
+// --- 旧版 1：每日礼包状态 ---
+message GetDailyGiftStatusRequest {}
+
+message GetDailyGiftStatusReply {
+    bool is_qq_vip = 1;       // 当前是否 QQ 会员
+    bool can_claim = 2;       // 今日是否可领
+    bool claimed_today = 3;   // 今日是否已领
+    repeated corepb.Item rewards = 4;  // 奖励预览
+}
+
+// --- 旧版 2：领取每日礼包 ---
+message ClaimDailyGiftRequest {}
+
+message ClaimDailyGiftReply {
+    repeated corepb.Item rewards = 1;  // 实际发放奖励
+}
+
+// --- 新版 3：拉状态 + 档位列表 ---
+message GetQQVipRewardsStatusRequest {}
+
+message GetQQVipRewardsStatusReply {
+    bool is_qq_vip = 1;                  // 当前是否 QQ 会员
+    bool can_claim = 2;                  // 每日礼包今日可领
+    bool claimed_today = 3;              // 今日已领
+    bool rewards_can_claim = 4;          // 特权奖励(皮肤/头像框)可领
+    repeated QQVipConfig active_configs = 5;  // 当前所有可用档位
+    bool has_redpoint = 6;               // 是否有红点
+}
+
+// 单个档位配置 (服务端下发)
+message QQVipConfig {
+    int32 type = 1;                      // 1 = 每日礼包档, 其他 = 特权奖励档
+    repeated corepb.Item rewards = 2;     // 该档位奖励列表
+    bool is_enable = 3;
+    int64 season_id = 4;
+    int64 id = 5;                        // ★ 这个 id 就是 ClaimQQVipRewardsRequest 要的 config_id
+    int64 reward_multiplier = 6;         // 倍数 (>1 表示活动期间翻倍)
+    int64 act_start_time = 7;
+    int64 act_end_time = 8;
+}
+
+// --- 新版 4：领取特权奖励 ---
+message ClaimQQVipRewardsRequest {
+    repeated int64 config_ids = 1;       // 把 active_configs 中要领的档位 id 全列在这
+}
+
+message ClaimQQVipRewardsReply {
+    repeated int64 granted_skin_item_ids = 1;          // 服务端发放的皮肤 itemId
+    repeated int64 granted_avatar_frame_item_ids = 2;  // 发放的头像框 itemId
+    repeated corepb.Item rewards = 3;                  // 发放的物品列表
+}
+
+// --- 新版 5：清红点 ---
+message MarkQQVipRedpointViewedRequest {}
+
+message MarkQQVipRedpointViewedReply {}
+
+// --- 新版 6：强制刷新 VIP 状态 (从 SVIP 开通页返回后调用) ---
+message RefreshVipInfoRequest {}
+
+message RefreshVipInfoReply {}
+
+// --- 推送：每日礼包状态变化 ---
+message DailyGiftStatusChangedNTF {
+    bool can_claim = 1;
+}
+
+// --- 推送：VIP 信息更新 ---
+message VipInfoUpdatedNTF {}

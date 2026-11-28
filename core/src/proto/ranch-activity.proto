@@ -1,0 +1,20 @@
+syntax = "proto3";
+package gamepb.ranchactivitypb;
+message ActivityContent {
+    int64 activity_id = 1;
+    int64 group_id = 2;
+    int64 type = 3;
+    string name = 4;
+    bytes extra = 5;
+    int64 begin_time = 6;
+    int64 end_time = 7;
+    int64 sort_order = 8;
+    int64 field_20 = 20;
+    int64 field_21 = 21;
+    int64 field_22 = 22;
+    int64 field_23 = 23;
+    int64 settle_start_time = 24;
+}
+message ActivityData { ActivityContent activity = 1; }
+message ActivityListRequest { int32 game_scene_id = 1; }
+message ActivityListReply { repeated ActivityData activities = 1; }

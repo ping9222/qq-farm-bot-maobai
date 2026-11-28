@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+package gamepb.bulletinboardpb;
+
+message BulletinItem {
+  int64 id = 1;
+  string title = 2;
+  int64 status = 3;
+  int64 type = 5;
+}
+
+message GetBulletinListRequest {
+  int64 page_size = 2;
+  int64 count = 1;
+}
+
+message GetBulletinListReply {
+  repeated BulletinItem bulletins = 1;
+}
+
+message GetBulletinDetailRequest {
+  int64 id = 1;
+}
+
+message GetBulletinDetailReply {
+  string title = 1;
+  string content = 2;
+  string begin_time = 3;
+  string end_time = 4;
+  string image_url = 5;
+}
+
+message BulletinListChangedNTF {
+  repeated BulletinItem bulletins = 1;
+}

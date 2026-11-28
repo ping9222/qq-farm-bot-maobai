@@ -1,0 +1,15 @@
+# NAS file managers may rename files to *_1.go / *_2.go when a release is
+# extracted over an existing directory. Go compiles every .go file in the
+# package, so those collision copies cause "redeclared in this block" errors.
+**/*_1.go
+**/*_2.go
+**/*_3.go
+**/*_4.go
+**/*_5.go
+**/* (1).go
+**/* (2).go
+
+# Local/runtime files are not part of the YYB Go image source.
+resource/db/
+*.log
+.git/

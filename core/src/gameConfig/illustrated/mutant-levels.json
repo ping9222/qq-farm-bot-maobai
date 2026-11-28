@@ -1,0 +1,265 @@
+{
+  "category": 2,
+  "categoryName": "超变图鉴",
+  "requestBodyHex": "0802",
+  "currentLevel": 20,
+  "currentPoints": 5360,
+  "levels": [
+    {
+      "level": 1,
+      "requiredPoints": 200,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 2,
+      "requiredPoints": 310,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 3,
+      "requiredPoints": 430,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 4,
+      "requiredPoints": 560,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 5,
+      "requiredPoints": 700,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 6,
+      "requiredPoints": 850,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 7,
+      "requiredPoints": 1020,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 8,
+      "requiredPoints": 1210,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 9,
+      "requiredPoints": 1410,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 10,
+      "requiredPoints": 1640,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 11,
+      "requiredPoints": 1890,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 12,
+      "requiredPoints": 2160,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 13,
+      "requiredPoints": 2460,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 14,
+      "requiredPoints": 2780,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 15,
+      "requiredPoints": 3130,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 16,
+      "requiredPoints": 3510,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 17,
+      "requiredPoints": 3920,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 18,
+      "requiredPoints": 4360,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 19,
+      "requiredPoints": 4830,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 20,
+      "requiredPoints": 5340,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 21,
+      "requiredPoints": 5880,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 22,
+      "requiredPoints": 6460,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 23,
+      "requiredPoints": 7080,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 24,
+      "requiredPoints": 7740,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    },
+    {
+      "level": 25,
+      "requiredPoints": 8430,
+      "rewards": [],
+      "rewardClaimed": false,
+      "rawFieldPresence": [
+        1,
+        2
+      ]
+    }
+  ],
+  "responseMeta": {
+    "clientSeq": "49",
+    "responseTime": "2026-08-19T11:14:36.899Z",
+    "bodyLength": 180,
+    "errorCode": "0"
+  }
+}

@@ -1,0 +1,98 @@
+syntax = "proto3";
+
+package gamepb.solartermspb;
+
+message GetSolarTermsRequest {}
+
+message SolarTermItem {
+    int64 id = 1;
+    int32 status = 2;
+    int64 begin_time = 3;
+    int64 end_time = 4;
+    repeated gamepb.solartermspb.SolarTermReward rewards = 5;
+    string name = 6;
+}
+
+message SolarTermReward {
+    int64 id = 1;
+    int64 count = 2;
+}
+
+message SolarTermsConfig {
+    int32 status = 1;
+    int64 activity_id = 2;
+    string config_json = 3;
+}
+
+message GetSolarTermsReply {
+    repeated SolarTermItem terms = 1;
+    int64 server_time = 2;
+    SolarTermsConfig config = 3;
+}
+
+message ClaimSolarTermsRequest {
+    int64 term_id = 1;
+}
+
+message ClaimSolarTermsReply {
+    repeated SolarTermReward rewards = 1;
+    SolarTermItem term = 2;
+}
+
+// 1.15.0.2_20261001 节令日历 V2。
+message GetSolarTermsV2Request {}
+
+message SolarTermsEventInfo {
+    int64 id = 1;
+    int32 window_status = 2;
+    int64 open_start_time = 3;
+    int64 open_end_time = 4;
+    repeated corepb.Item rewards = 5;
+    repeated corepb.Item question_rewards = 6;
+    bool direct_claimed = 7;
+    bool quiz_claimed = 8;
+    bool quiz_wrong_today = 9;
+    repeated int32 wrong_options = 10;
+}
+
+message SolarSeasonInfo {
+    int64 id = 1;
+    repeated int64 event_ids = 2;
+    int32 lit_count = 3;
+    int32 total_count = 4;
+    bool reward_claimable = 5;
+    bool reward_claimed = 6;
+    repeated corepb.Item rewards = 7;
+    bool current = 8;
+}
+
+message GetSolarTermsV2Reply {
+    repeated SolarTermsEventInfo events = 1;
+    int64 server_time = 2;
+    int64 default_event_id = 3;
+    repeated SolarSeasonInfo seasons = 4;
+    bool entry_red_dot = 5;
+    bool album_red_dot = 6;
+}
+
+message ClaimSolarTermsV2Request { int64 id = 1; }
+message ClaimSolarTermsV2Reply {
+    repeated corepb.Item rewards = 1;
+    SolarTermsEventInfo updated_event = 2;
+}
+
+message AnswerSolarTermsRequest {
+    int64 id = 1;
+    int32 option_index = 2;
+}
+message AnswerSolarTermsReply {
+    bool correct = 1;
+    repeated corepb.Item rewards = 2;
+    SolarTermsEventInfo updated_event = 3;
+}
+
+message ClaimSolarSeasonRequest { int64 id = 1; }
+message ClaimSolarSeasonReply {
+    repeated corepb.Item rewards = 1;
+    SolarSeasonInfo updated_season = 2;
+}

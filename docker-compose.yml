@@ -1,0 +1,69 @@
+name: qq-farm-assistant
+
+services:
+  yyb-go:
+    build:
+      context: ./yyb-go
+    image: qq-farm-yyb-go:nas
+    restart: unless-stopped
+    volumes:
+      - yyb-go-data:/app/resource/db
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  qq-farm-bot:
+    build:
+      context: .
+      dockerfile: core/Dockerfile
+    image: qq-farm-bot:nas
+    init: true
+    restart: unless-stopped
+    depends_on:
+      yyb-go:
+        condition: service_healthy
+    ports:
+      - "${ADMIN_PORT:-3007}:3007"
+    volumes:
+      - qq-farm-data:/app/core/data
+    env_file:
+      - ./assistant.runtime.env
+    environment:
+      TZ: ${TZ:-Asia/Shanghai}
+      NODE_ENV: production
+      ADMIN_PORT: 3007
+      FARM_DATA_DIR: /app/core/data
+      WX_PROXY_API_URL: http://yyb-go:8000
+      WX_PROXY_APP_ID: ${WX_PROXY_APP_ID:-wx5306c5978fdb76e4}
+      NAPCAT_GATEWAY_URL: ${NAPCAT_GATEWAY_URL:-http://napcat-gateway:6100}
+      NAPCAT_FARM_APP_ID: ${FARM_APP_ID:-1112386029}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:3007/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - default
+      - qq-farm-napcat
+
+networks:
+  default:
+    driver: bridge
+  qq-farm-napcat:
+    name: qq-farm-napcat
+    external: true
+
+volumes:
+  qq-farm-data:
+    name: qq-farm-data
+  yyb-go-data:
+    name: qq-farm-yyb-go-data

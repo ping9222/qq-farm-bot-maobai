@@ -1,0 +1,81 @@
+syntax = "proto3";
+
+package gamepb.msgboardpb;
+
+message MsgBoardEntry {
+  string author = 1;
+  int64 time = 2;
+  string content = 3;
+}
+
+message MsgBoardProfile {
+  string owner = 1;
+  int64 update_time = 2;
+  repeated MsgBoardEntry messages = 3;
+  string token = 7;
+  int64 created_time = 8;
+}
+
+message GetMsgBoardProfileRequest {
+  int64 gid = 1;
+}
+
+message GetMsgBoardProfileReply {
+  repeated MsgBoardProfile profiles = 1;
+}
+
+message SetMsgBoardProfileRequest {
+  int64 gid = 1;
+  string content = 2;
+}
+
+message SetMsgBoardProfileReply {
+  MsgBoardProfile profile = 1;
+}
+
+// Message list entries use a wider wire shape than the profile preview. The
+// fields below cover the stable identity, author, text and timestamp fields
+// observed in the live client.
+message MsgBoardMessage {
+  string id = 1;
+  int64 from_gid = 2;
+  int64 to_gid = 3;
+  string author = 4;
+  string avatar_url = 5;
+  string content = 6;
+  int64 time = 7;
+  repeated MsgBoardMessage replies = 17;
+}
+
+message GetMessageListRequest {
+  int64 gid = 1;
+  int32 page = 2;
+  int32 page_size = 3;
+}
+
+message GetMessageListReply {
+  repeated MsgBoardMessage messages = 1;
+  MsgBoardProfile profile = 3;
+}
+
+message PostMessageRequest {
+  int64 gid = 1;
+  int64 from_gid = 2;
+  string content = 3;
+  int64 message_type = 4;
+}
+
+message PostMessageReply {
+  MsgBoardMessage message = 1;
+}
+
+message PostReplyRequest {
+  string message_id = 1;
+  int64 gid = 2;
+  string content = 3;
+  string reply_id = 4;
+}
+
+message PostReplyReply {
+  MsgBoardMessage reply = 1;
+}

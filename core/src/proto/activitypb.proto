@@ -1,0 +1,496 @@
+syntax = "proto3";
+
+package gamepb.activitypb;
+
+import "corepb.proto";
+
+// ============ 活动服务 ============
+
+// --- 获取活动列表 ---
+message ActivityItem {
+    int64 activity_id = 1;
+    string name = 2;
+    int32 status = 3;           // 活动状�?
+    int64 begin_time = 4;
+    int64 end_time = 5;
+    int32 type = 6;
+    string icon_url = 7;
+    int32 sort_order = 8;
+    int32 group_id = 9;
+}
+
+message ListRequest {}
+
+// Current activity feed used by the 2026 activity center.
+message ActivityListRequest { int32 game_scene_id = 1; }
+
+message ListReply {
+    repeated ActivityItem activities = 1;
+}
+
+// --- 获取活动�?---
+message ActivityGroup {
+    int64 group_id = 1;
+    string name = 2;
+    repeated ActivityItem activities = 3;
+}
+
+message GetGroupRequest {
+    int64 group_id = 1;
+}
+
+message GetGroupReply {
+    ActivityGroup group = 1;
+}
+
+// 以薯换福 uses the newer ActivityData envelope on the same GetGroup/Operate RPCs.
+message YshfActivityHead {
+    int64 activity_id = 1;
+    int64 group_id = 2;
+    int64 type = 3;
+    bytes name = 4;
+    bytes extra = 5;
+    int64 begin_time = 6;
+    int64 end_time = 7;
+    int64 sort_order = 8;
+    int64 field_20 = 20;
+    int64 field_21 = 21;
+    int64 field_22 = 22;
+    int64 field_23 = 23;
+    int64 settle_start_time = 24;
+}
+
+message YshfActivityData {
+    YshfActivityHead activity = 1;
+    repeated YshfActivityData children = 2;
+    YshfState yishuhuanfu = 130;
+}
+
+message YshfGetGroupReply {
+    YshfActivityData group = 1;
+}
+
+message YshfEmpty {}
+message YshfClaims { bool seed_claimed = 1; bool share_claimed = 2; }
+message YshfShareState { int64 bonus = 1; int64 field_2 = 2; int64 timestamp = 3; int64 field_4 = 4; }
+message YshfActionSlot { int64 field_1 = 1; int64 field_2 = 2; int64 field_3 = 3; }
+message YshfState {
+    YshfClaims claims = 1;
+    YshfShareState share = 2;
+    int64 luck_coin = 3;
+    YshfActionSlot actions = 4;
+    int64 base_price = 5;
+    int64 bonus_price = 6;
+    int64 capacity = 7;
+    int64 pending_commission = 11;
+    int64 commission_flag = 13;
+}
+message YshfGrant { int64 item_id = 1; int64 count = 2; }
+message YshfGrantReply { YshfGrant grant = 1; }
+message YshfShopBrief { int64 gid = 1; string name = 2; string avatar = 3; int64 level = 4; }
+message YshfShopQuote { int64 base_price = 1; int64 bonus_price = 2; int64 quota = 3; YshfShopBrief shop = 4; }
+message YshfShopQueryReply { YshfShopQuote quote = 1; bool can_sell = 2; }
+message YshfSellReply { int64 count = 1; int64 price = 2; int64 total = 3; int64 quota = 4; int64 balance = 5; }
+message YshfPurchaseRecord {
+    int64 timestamp = 1;
+    int64 gid = 2;
+    int64 count = 3;
+    int64 total = 4;
+    string name = 6;
+    string avatar = 7;
+    int64 level = 8;
+    int64 commission = 9;
+}
+message YshfRecordReply { repeated YshfPurchaseRecord records = 1; }
+message YshfCatalogGoods { int64 index = 1; int64 price = 2; int64 status = 3; int64 limit = 4; int64 field_5 = 5; int64 field_6 = 6; int64 field_7 = 7; }
+message YshfCatalog { repeated YshfCatalogGoods goods = 1; int64 field_2 = 2; }
+message YshfCommissionReply { int64 amount = 1; int64 field_3 = 3; int64 balance = 4; }
+message YshfExchangeGrant { int64 item_id = 1; int64 count = 2; int64 field_3 = 3; int64 field_6 = 6; int64 field_7 = 7; }
+message YshfExchangeReply { int64 price = 1; YshfExchangeGrant grant = 2; int64 balance = 3; int64 field_4 = 4; int64 field_5 = 5; }
+
+message YshfClaimSeedRequest { int64 activity_id = 1; int64 cmd = 2; YshfEmpty params = 191; }
+message YshfShopQueryRequest { message Params { int64 shop_gid = 1; } int64 activity_id = 1; int64 cmd = 2; Params params = 192; }
+message YshfSellRequest { message Params { int64 shop_gid = 1; int64 count = 2; } int64 activity_id = 1; int64 cmd = 2; Params params = 193; }
+message YshfRecordRequest { int64 activity_id = 1; int64 cmd = 2; YshfEmpty params = 195; }
+message YshfExchangeRequest { message Params { int64 index = 1; int64 count = 2; } int64 activity_id = 1; int64 cmd = 2; Params params = 196; }
+message YshfCatalogRequest { int64 activity_id = 1; int64 cmd = 2; YshfEmpty params = 197; }
+message YshfShareRequest { int64 activity_id = 1; int64 cmd = 2; YshfEmpty params = 198; }
+message YshfClaimCommissionRequest { int64 activity_id = 1; int64 cmd = 2; YshfEmpty params = 199; }
+message YshfOperateReply {
+    int64 activity_id = 1;
+    int64 operate_type = 2;
+    YshfActivityData activity = 3;
+    YshfGrantReply yshf_claim_seed = 191;
+    YshfShopQueryReply yshf_shop = 192;
+    YshfSellReply yshf_sell = 193;
+    YshfRecordReply yshf_records = 195;
+    YshfExchangeReply yshf_exchange = 196;
+    YshfCatalog yshf_catalog = 197;
+    YshfGrantReply yshf_share = 198;
+    YshfCommissionReply yshf_commission = 199;
+}
+
+message HefengDrawOptions {
+    int32 free_count = 1; // 使用免费次数时传抽取次数；点券抽取为 0�?
+    int32 count = 2; // 使用点券次数时传抽取次数；免费抽取为 0�?
+}
+
+message HefengExchangeOptions {
+    int64 goods_id = 1;
+    int32 count = 2;
+}
+
+message CampCheerJoinOptions {
+    int32 camp_id = 1;
+}
+
+message CampCheerSubmitOptions {
+    int32 count = 1;
+}
+
+message CampCheerClaimRewardOptions {
+    int32 tier_index = 1;
+}
+
+// --- 活动操作 (参与/领取奖励) ---
+message OperateRequest {
+    int64 activity_id = 1;
+    int32 operate_type = 2;     // 操作类型
+    int64 param = 3;            // 附加参数
+    HefengExchangeOptions hefeng_exchange = 101;
+    ActivityDailySigninClaimOptions daily_signin_claim = 103;
+    HefengDrawOptions hefeng_draw = 107;
+    bytes unknown_108 = 108;    // 荷风游记记录请求会显式发送空 bytes，含义尚未确�?
+    CampCheerJoinOptions camp_cheer_join = 109;
+    CampCheerSubmitOptions camp_cheer_submit = 110;
+    CampCheerClaimRewardOptions camp_cheer_claim_reward = 111;
+    QingmeiBatchBrewOptions qingmei_batch_brew = 112;
+    QingmeiBrewOptions qingmei_brew = 113;
+    QingmeiSellOptions qingmei_sell = 114;
+    bytes stargazing_claim = 119; // 观星礼录一键领取会显式发送空 bytes
+}
+
+message OperateReply {
+    repeated corepb.Item items = 1;  // 奖励物品
+    int32 result = 2;
+}
+
+// --- 活动变更通知 ---
+message ActiviesChangeNotify {
+    repeated ActivityItem activities = 1;
+}
+
+// ============ 荷风游记�?026-06 实际协议的已确认字段�?============
+
+message HefengActivityProfile {
+    int64 activity_id = 1;
+    int64 group_id = 2;
+    int32 activity_type = 3;
+    string name = 4;
+    string config_json = 5;
+    int64 begin_time = 6;
+    int64 end_time = 7;
+    int32 sort_order = 8;
+    int32 enabled = 20;
+    int32 extra_flag = 23;
+}
+
+message HefengItem {
+    int64 id = 1;
+    int64 count = 2;
+}
+
+message HefengDrawPoolItem {
+    int32 pool_id = 1;
+    int32 rarity = 2;
+    HefengItem reward = 3;
+    int32 count = 4;
+    string probability_text = 6;
+}
+
+message HefengDrawState {
+    int32 free_remaining_count = 1;
+    int32 free_limit = 2;
+    int32 paid_remaining_count = 3;
+    int32 max_batch_count = 4;
+    int64 currency_item_id = 5;
+    int64 single_cost = 6;
+    int64 next_cost = 7;
+    repeated HefengDrawPoolItem pool = 8;
+}
+
+message HefengExchangeGoods {
+    int64 goods_id = 1;
+    HefengItem reward = 2;
+    HefengItem price = 3;
+    int32 limit_count = 4;
+    int32 sort_order = 6;
+    string name = 7;
+    string image_json = 8;
+    int32 bought_count = 9;
+    int32 category = 10;
+    int32 enabled = 11;
+}
+
+message HefengExchangeState {
+    repeated HefengExchangeGoods goods = 1;
+}
+
+message HefengDrawRecordReward {
+    int32 pool_id = 1;
+    HefengItem item = 2;
+    int32 featured = 4;
+}
+
+message HefengDrawRecord {
+    int64 created_at = 1;
+    repeated HefengDrawRecordReward rewards = 2;
+}
+
+message HefengDrawHistory {
+    repeated HefengDrawRecord records = 1;
+}
+
+message HefengDrawResultEntry {
+    int32 pool_id = 1;
+    HefengItem reward = 2;
+    int32 featured = 4;
+}
+
+message HefengDrawResult {
+    repeated HefengDrawResultEntry entries = 1;
+    repeated HefengItem rewards = 2;
+    HefengItem cost = 3;
+}
+
+message HefengExchangeResult {
+    HefengItem reward = 1;
+    HefengItem cost = 2;
+}
+
+message HefengActivityModule {
+    HefengActivityProfile profile = 1;
+    HefengExchangeState exchange = 102;
+    HefengDrawState draw = 105;
+    HefengDrawHistory draw_history = 109;
+}
+
+message HefengActivityGroup {
+    HefengActivityProfile profile = 1;
+    repeated HefengActivityModule modules = 2;
+}
+
+message HefengGetGroupReply {
+    HefengActivityGroup group = 1;
+}
+
+message HefengOperateReply {
+    int64 activity_id = 1;
+    int32 operate_type = 2;
+    HefengActivityModule module = 3;
+    HefengExchangeResult exchange_result = 101;
+    HefengDrawResult draw_result = 108;
+    HefengDrawHistory draw_history = 109;
+}
+
+// ============ 粽香大比拼（2026-06 实际协议已确认字段）============
+
+message ZongxiangActivityHead {
+    int64 id = 1;
+    int64 group_id = 2;
+    int32 type = 3;
+    string name = 4;
+    string desc = 5;
+    int64 start_time = 6;
+    int64 end_time = 7;
+    int32 client_id = 8;
+    int32 status = 20;
+    int32 splash_order = 21;
+    bool splashed = 22;
+    bool has_red_dot = 23;
+}
+
+message ZongxiangRewardItems {
+    repeated corepb.Item items = 1;
+}
+
+message ZongxiangTierInfo {
+    int32 tier_index = 1;
+    int64 need_score = 2;
+    bool claimed = 3;
+    repeated corepb.Item rewards = 4;
+    map<int32, ZongxiangRewardItems> camp_rewards = 5;
+}
+
+message ZongxiangFinalReward {
+    int64 threshold = 1;
+    repeated corepb.Item rewards = 2;
+}
+
+message ZongxiangCampCheerState {
+    int32 camp_id = 1;
+    int64 personal_cheer = 2;
+    repeated ZongxiangTierInfo tier_info = 3;
+    map<int32, int64> camp_progress = 4;
+    bool settled = 5;
+    int32 winner_camp = 6;
+    map<int32, ZongxiangFinalReward> final_reward = 7;
+    int64 settlement_time = 8;
+}
+
+// ============ 通用赛季活动（2026-07 千星游记抓包确认）============
+
+message ActivityShopGoods {
+    int64 id = 1;
+    repeated corepb.Item item = 2;
+    repeated corepb.Item cost = 3;
+    int64 purchase_limit = 4;
+    int64 purchased_count = 5;
+    int32 order = 6;
+    string name = 7;
+    string desc = 8;
+    int32 background_type = 10;
+    int32 restriction_type = 11;
+    string group_name = 12;
+}
+
+message ActivityShopState {
+    repeated ActivityShopGoods goods = 1;
+}
+
+message ActivityListSummary {
+    int64 id = 1;
+    string name = 2;
+    int64 start_time = 3;
+    int64 end_time = 4;
+}
+
+message ActivityShopBuyResult {
+    repeated corepb.Item awards = 1;
+    repeated corepb.Item costs = 2;
+}
+
+// 青酿换万金（2026-08 实际协议字段）
+message ActivityDailySigninReward {
+    int64 id = 1;
+    string desc = 2;
+    repeated corepb.Item item = 3;
+}
+
+message ActivityDailySigninState {
+    bool claimed_today = 1;
+    repeated ActivityDailySigninReward rewards = 2;
+}
+
+message QingmeiState {
+    int64 brewed_gold = 1;
+    int64 brewed_count = 2;
+    int64 brew_limit = 3;
+    repeated int64 brew_price_counts = 4;
+    repeated int64 brew_gold_counts = 5;
+    bool has_critical = 6;
+    int64 min_price = 7;
+    repeated int64 cost_item_ids = 8;
+    int64 max_price = 9;
+}
+
+message ActivityDailySigninClaimOptions {
+    int64 reward_id = 1;
+}
+
+message QingmeiBatchBrewItem {
+    int64 item_uid = 1;
+    int64 count = 2;
+}
+
+message QingmeiBatchBrewOptions {
+    repeated QingmeiBatchBrewItem items = 1;
+}
+
+message QingmeiBrewOptions {}
+
+message QingmeiSellOptions {
+    int64 sell_type = 1;
+}
+
+message ActivityDailySigninClaimResult {
+    repeated corepb.Item awards = 1;
+}
+
+message QingmeiBatchBrewResult {
+    int64 gold = 1;
+}
+
+message QingmeiBrewResult {
+    int64 brewed_count = 1;
+    int64 price = 2;
+    int64 total_gold = 3;
+    bool critical = 4;
+}
+
+message QingmeiSellResult {
+    int64 sell_type = 1;
+    int64 gold = 2;
+    corepb.Item award = 3;
+}
+
+// 观星礼录（2026-07 实际回包 field 110）
+message StargazingDailyReward {
+    int32 day = 1;
+    bool available = 2;
+    bool claimed = 3;
+    repeated corepb.Item rewards = 5;
+}
+
+message StargazingConstellation {
+    int32 day = 1;
+    string name = 3;
+    string star_map = 4;
+    string detail_json = 5;
+}
+
+message StargazingState {
+    int32 current_day = 1;
+    int32 cycle_days = 2;
+    repeated StargazingDailyReward daily_rewards = 4;
+    repeated StargazingConstellation constellations = 5;
+}
+
+message StargazingClaimResult {
+    repeated int32 claimed_days = 1 [packed = true];
+    repeated corepb.Item rewards = 2;
+}
+
+message ZongxiangActivityModule {
+    ZongxiangActivityHead head = 1;
+    ActivityShopState shop = 102;
+    ActivityDailySigninState daily_signin = 103;
+    QingmeiState qingmei = 108;
+    ZongxiangCampCheerState camp_cheer = 107;
+    StargazingState stargazing = 110;
+}
+
+message ZongxiangActivityGroup {
+    ZongxiangActivityHead head = 1;
+    repeated ZongxiangActivityModule children = 2;
+}
+
+message ZongxiangListReply {
+    repeated ZongxiangActivityGroup groups = 1;
+    repeated ActivityListSummary all_activities = 2;
+}
+
+message ZongxiangOperateReply {
+    int64 id = 1;
+    int32 cmd = 2;
+    ZongxiangActivityModule activity = 3;
+    ActivityShopBuyResult shop_buy = 101;
+    ActivityDailySigninClaimResult daily_signin_claim = 104;
+    bytes camp_cheer_join = 109;
+    bytes camp_cheer_submit = 110;
+    bytes camp_cheer_claim_reward = 111;
+    QingmeiBatchBrewResult qingmei_batch_brew = 113;
+    QingmeiBrewResult qingmei_brew = 114;
+    QingmeiSellResult qingmei_sell = 115;
+    StargazingClaimResult stargazing_result = 120;
+}

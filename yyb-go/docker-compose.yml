@@ -1,0 +1,8 @@
+services:
+  yyb-go:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./resource:/app/resource
+    restart: unless-stopped

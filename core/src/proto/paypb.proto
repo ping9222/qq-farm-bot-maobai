@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package gamepb.paypb;
+
+service PayService {
+  rpc GetRechargeInfo(GetRechargeInfoRequest) returns (GetRechargeInfoReply);
+}
+
+message GetRechargeInfoRequest {
+  string scene = 1;
+}
+
+message RechargeInfo {
+  int64 diamond_balance = 1;
+  int64 unknown_3 = 3;
+  int64 unknown_4 = 4;
+  repeated int64 recharge_product_ids = 5;
+}
+
+message GetRechargeInfoReply {
+  RechargeInfo info = 1;
+}

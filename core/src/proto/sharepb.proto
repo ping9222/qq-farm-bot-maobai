@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package gamepb.sharepb;
+
+import "corepb.proto";
+
+message CheckCanShareRequest {}
+
+message CheckCanShareReply {
+    bool can_share = 1;
+}
+
+// 当前服务端的分享上报协议使用入口/场景字段。
+message ReportShareRequest {
+    int32 field_1 = 1;
+    int32 field_4 = 4;
+}
+
+// 成功与否由 Gate RPC 错误码决定，回包结果是 opaque bytes。
+message ReportShareReply {
+    bytes result = 1;
+}
+
+message ClaimShareRewardRequest {
+    bool field_1 = 1;
+}
+
+// 新协议把奖励列表放在字段 1，避免按旧字段 3 解码造成越界。
+message ClaimShareRewardReply {
+    repeated corepb.Item items = 1;
+}
+

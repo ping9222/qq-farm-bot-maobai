@@ -1,0 +1,66 @@
+syntax = "proto3";
+
+package gamepb.seasonpb;
+
+import "corepb.proto";
+
+message GetSeasonInfoRequest {
+    int64 query_type = 1; // 官方客户端进入活动时发送 1，刷新时也可能发送 0
+}
+
+message ClaimBattlePassRewardsRequest {}
+
+message SeasonActivity {
+    int64 activity_id = 1;
+    int32 activity_type = 2;
+    string activity_name = 3;
+    int64 start_time = 4;
+    int64 end_time = 5;
+}
+
+message SeasonRewardLevel {
+    int32 level = 1;
+    repeated corepb.Item free_rewards = 2;
+    repeated corepb.Item premium_rewards = 3;
+    bool is_key_level = 4;
+}
+
+message SeasonBattlePass {
+    int64 battlepass_id = 1;
+    int32 level = 2;
+    int64 total_exp = 3;
+    int64 current_level_exp = 4;
+    int64 next_level_need_exp = 5;
+    int32 max_level = 6;
+    repeated SeasonRewardLevel levels = 8;
+    int32 free_claimed_level = 9;
+    int32 last_notified_level = 11;
+    int64 last_notified_exp = 12;
+    bool opening_shown = 13;
+    repeated corepb.Item opening_preview_rewards = 14;
+    string name = 16;
+    string desc = 17;
+    bool premium_purchase_warning = 18;
+}
+
+message CurrentSeason {
+    int64 season_id = 1;
+    string season_name = 2;
+    int32 phase = 3;
+    int64 preheat_start_time = 4;
+    int64 active_start_time = 5;
+    int64 active_end_time = 6;
+    int64 server_time = 7;
+    repeated SeasonActivity activities = 8;
+    SeasonBattlePass battlepass = 10;
+}
+
+message GetSeasonInfoReply {
+    CurrentSeason current_season = 1;
+}
+
+message ClaimBattlePassRewardsReply {
+    repeated corepb.Item rewards = 1;
+    repeated int32 claimed_levels = 2;
+    SeasonBattlePass battlepass = 3;
+}

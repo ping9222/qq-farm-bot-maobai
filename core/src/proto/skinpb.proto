@@ -1,0 +1,60 @@
+syntax = "proto3";
+
+package gamepb.skinpb;
+
+// ============ 装扮列表 ============
+message SkinInfo {
+    int32 id = 1;
+    string name = 2;
+    string desc = 3;
+    string image = 4;
+    int32 slot = 5;
+    bool owned = 6;
+    bool equipped = 7;
+}
+
+message GetSkinListRequest {
+    bool refresh = 1;
+    bool full = 2;
+}
+
+message GetSkinListReply {
+    int32 code = 1;
+    string message = 2;
+    repeated SkinInfo skins = 3;
+    repeated int32 owned_ids = 4;
+    message EquippedSlot {
+        int32 slot = 1;
+        int32 skin_id = 2;
+    }
+    repeated EquippedSlot equipped = 5;
+}
+
+message EquipSkinRequest {
+    int32 skin_id = 1;
+    int32 slot = 2;
+}
+
+message EquipSkinReply {
+    int32 code = 1;
+    string message = 2;
+    bool success = 3;
+}
+
+message SkinsOwnedRequest {}
+
+message Pair {
+    int32 id = 1;
+    int32 value = 2;
+    bool owned = 3;
+}
+
+message SkinsOwnedReply {
+    repeated Pair pairs = 1;
+}
+
+message SkinsEquippedRequest {}
+
+message SkinsEquippedReply {
+    repeated Pair pairs = 1;
+}

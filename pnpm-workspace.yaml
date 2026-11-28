@@ -1,0 +1,18 @@
+packages:
+  - core
+  - web
+
+allowBuilds:
+  '@parcel/watcher': true
+  better-sqlite3: true
+  esbuild: true
+  protobufjs: true
+
+ignoredBuiltDependencies:
+  - '@parcel/watcher'
+  - esbuild
+  - protobufjs
+
+# 依赖版本钉子（原 package.json "pnpm.overrides" 字段，新版 pnpm 改读这里）
+overrides:
+  '@babel/traverse': 7.26.10

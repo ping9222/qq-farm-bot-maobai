@@ -1,0 +1,28 @@
+{
+  "sourceVersion": "1.14.2.11_20260922",
+  "choices": [
+    { "choose_id": 1, "desc": "财运" },
+    { "choose_id": 2, "desc": "感情" },
+    { "choose_id": 3, "desc": "前程" },
+    { "choose_id": 4, "desc": "生活" },
+    { "choose_id": 5, "desc": "农耕" },
+    { "choose_id": 6, "desc": "人际" }
+  ],
+  "texts": [],
+  "rewards": [
+    { "day_id": 1, "reward": "6001:20" },
+    { "day_id": 2, "reward": "26030:48" },
+    { "day_id": 3, "reward": "80003:2" },
+    { "day_id": 4, "reward": "26030:12" },
+    { "day_id": 5, "reward": "80013:2" },
+    { "day_id": 6, "reward": "26030:12" },
+    { "day_id": 7, "reward": "80004:1" },
+    { "day_id": 8, "reward": "20435:48" },
+    { "day_id": 9, "reward": "6001:20" },
+    { "day_id": 10, "reward": "20435:12" },
+    { "day_id": 11, "reward": "1002:100" },
+    { "day_id": 12, "reward": "20435:12" },
+    { "day_id": 13, "reward": "80014:1" },
+    { "day_id": 14, "reward": "204010:1" }
+  ]
+}
